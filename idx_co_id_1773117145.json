@@ -1,10 +1,10 @@
 {
   "metadata": {
     "scraper_name": "IDX Native Browser API Scraper",
-    "timestamp": 1795462785,
-    "scrape_date": "2026-11-24T02:39:45.002812",
-    "total_stocks": 944,
-    "total_brokers": 0
+    "timestamp": 1796319533,
+    "scrape_date": "2026-12-04T00:38:53.153652",
+    "total_stocks": 943,
+    "total_brokers": 88
   },
   "stocks": {
     "AALI": {
@@ -63,13 +63,133 @@
       "Saham_Beredar": 589896800,
       "Tanggal_Pencatatan": "1994-06-13T00:00:00"
     },
+    "IMPC": {
+      "Kode": "IMPC",
+      "Nama_Perusahaan": "Impack Pratama Industri Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 54907000000,
+      "Tanggal_Pencatatan": "2014-12-17T00:00:00"
+    },
+    "INAF": {
+      "Kode": "INAF",
+      "Nama_Perusahaan": "Indofarma Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 3099267500,
+      "Tanggal_Pencatatan": "2001-04-17T00:00:00"
+    },
+    "INAI": {
+      "Kode": "INAI",
+      "Nama_Perusahaan": "Indal Aluminium Industry Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 633600000,
+      "Tanggal_Pencatatan": "1994-12-05T00:00:00"
+    },
+    "INCI": {
+      "Kode": "INCI",
+      "Nama_Perusahaan": "Intanwijaya Internasional Tbk",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 207656617,
+      "Tanggal_Pencatatan": "1990-07-24T00:00:00"
+    },
+    "INCO": {
+      "Kode": "INCO",
+      "Nama_Perusahaan": "Vale Indonesia Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 10539784534,
+      "Tanggal_Pencatatan": "1990-05-16T00:00:00"
+    },
+    "INDF": {
+      "Kode": "INDF",
+      "Nama_Perusahaan": "Indofood Sukses Makmur Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 8780426500,
+      "Tanggal_Pencatatan": "1994-07-14T00:00:00"
+    },
+    "INDR": {
+      "Kode": "INDR",
+      "Nama_Perusahaan": "Indo-Rama Synthetics Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 654351707,
+      "Tanggal_Pencatatan": "1990-08-03T00:00:00"
+    },
+    "INDS": {
+      "Kode": "INDS",
+      "Nama_Perusahaan": "Indospring Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 6562497100,
+      "Tanggal_Pencatatan": "1990-08-10T00:00:00"
+    },
+    "DNAR": {
+      "Kode": "DNAR",
+      "Nama_Perusahaan": "Bank Oke Indonesia Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 16721891185,
+      "Tanggal_Pencatatan": "2014-07-11T00:00:00"
+    },
+    "DNET": {
+      "Kode": "DNET",
+      "Nama_Perusahaan": "Indoritel Makmur Internasional",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 14184000000,
+      "Tanggal_Pencatatan": "2000-12-11T00:00:00"
+    },
+    "DOID": {
+      "Kode": "DOID",
+      "Nama_Perusahaan": "BUMA Internasional Grup Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 7651007132,
+      "Tanggal_Pencatatan": "2001-06-15T00:00:00"
+    },
+    "DPNS": {
+      "Kode": "DPNS",
+      "Nama_Perusahaan": "Duta Pertiwi Nusantara Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 331129952,
+      "Tanggal_Pencatatan": "1990-08-08T00:00:00"
+    },
+    "DSFI": {
+      "Kode": "DSFI",
+      "Nama_Perusahaan": "Dharma Samudera Fishing Indust",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 1857135500,
+      "Tanggal_Pencatatan": "2000-03-24T00:00:00"
+    },
+    "DSNG": {
+      "Kode": "DSNG",
+      "Nama_Perusahaan": "Dharma Satya Nusantara Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 10599842400,
+      "Tanggal_Pencatatan": "2013-06-14T00:00:00"
+    },
+    "DSSA": {
+      "Kode": "DSSA",
+      "Nama_Perusahaan": "Dian Swastatika Sentosa Tbk",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 188785446800,
+      "Tanggal_Pencatatan": "2009-12-10T00:00:00"
+    },
     "ADHI": {
       "Kode": "ADHI",
       "Nama_Perusahaan": "Adhi Karya (Persero) Tbk.",
       "Sektor": "",
       "Papan_Pencatatan": "",
       "Saham_Beredar": 8407608979,
-      "Tanggal_Pencatatan": "2004-03-18T00:00:00"
+      "Tanggal_Pencatatan": "2013-03-18T00:00:00"
     },
     "ADMF": {
       "Kode": "ADMF",
@@ -77,7 +197,7 @@
       "Sektor": "",
       "Papan_Pencatatan": "",
       "Saham_Beredar": 1235803109,
-      "Tanggal_Pencatatan": "2004-03-31T00:00:00"
+      "Tanggal_Pencatatan": "2013-03-04T00:00:00"
     },
     "ADMG": {
       "Kode": "ADMG",
@@ -109,7 +229,7 @@
       "Sektor": "",
       "Papan_Pencatatan": "",
       "Saham_Beredar": 24493093216,
-      "Tanggal_Pencatatan": "2003-08-08T00:00:00"
+      "Tanggal_Pencatatan": "2017-07-10T00:00:00"
     },
     "AGRS": {
       "Kode": "AGRS",
@@ -126,6 +246,718 @@
       "Papan_Pencatatan": "",
       "Saham_Beredar": 7730150865,
       "Tanggal_Pencatatan": "1990-09-14T00:00:00"
+    },
+    "CANI": {
+      "Kode": "CANI",
+      "Nama_Perusahaan": "Capitol Nusantara Indonesia Tb",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 833440000,
+      "Tanggal_Pencatatan": "2014-01-16T00:00:00"
+    },
+    "CASS": {
+      "Kode": "CASS",
+      "Nama_Perusahaan": "Cahaya Aero Services Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 2086950000,
+      "Tanggal_Pencatatan": "2011-12-05T00:00:00"
+    },
+    "CEKA": {
+      "Kode": "CEKA",
+      "Nama_Perusahaan": "Wilmar Cahaya Indonesia Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 595000000,
+      "Tanggal_Pencatatan": "1996-07-09T00:00:00"
+    },
+    "CENT": {
+      "Kode": "CENT",
+      "Nama_Perusahaan": "Centratama Telekomunikasi Indo",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 31183464900,
+      "Tanggal_Pencatatan": "2001-11-01T00:00:00"
+    },
+    "CFIN": {
+      "Kode": "CFIN",
+      "Nama_Perusahaan": "Clipan Finance Indonesia Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 3984520457,
+      "Tanggal_Pencatatan": "1990-08-27T00:00:00"
+    },
+    "CINT": {
+      "Kode": "CINT",
+      "Nama_Perusahaan": "Chitose Internasional Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 1000000000,
+      "Tanggal_Pencatatan": "2014-06-27T00:00:00"
+    },
+    "CITA": {
+      "Kode": "CITA",
+      "Nama_Perusahaan": "Cita Mineral Investindo Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 3960361250,
+      "Tanggal_Pencatatan": "2002-03-20T00:00:00"
+    },
+    "INOV": {
+      "Kode": "INOV",
+      "Nama_Perusahaan": "Inocycle Technology Group Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 1808221900,
+      "Tanggal_Pencatatan": "2019-07-10T00:00:00"
+    },
+    "ARKA": {
+      "Kode": "ARKA",
+      "Nama_Perusahaan": "Arkha Jayanti Persada Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 2000000000,
+      "Tanggal_Pencatatan": "2019-07-10T00:00:00"
+    },
+    "SMKL": {
+      "Kode": "SMKL",
+      "Nama_Perusahaan": "Satyamitra Kemas Lestari Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 3418085290,
+      "Tanggal_Pencatatan": "2019-07-11T00:00:00"
+    },
+    "HDIT": {
+      "Kode": "HDIT",
+      "Nama_Perusahaan": "Hensel Davest Indonesia Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 1524680000,
+      "Tanggal_Pencatatan": "2019-07-12T00:00:00"
+    },
+    "KEEN": {
+      "Kode": "KEEN",
+      "Nama_Perusahaan": "Kencana Energi Lestari Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 3666312500,
+      "Tanggal_Pencatatan": "2019-09-02T00:00:00"
+    },
+    "BAPI": {
+      "Kode": "BAPI",
+      "Nama_Perusahaan": "Bhakti Agung Propertindo Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 5591980103,
+      "Tanggal_Pencatatan": "2019-09-16T00:00:00"
+    },
+    "TFAS": {
+      "Kode": "TFAS",
+      "Nama_Perusahaan": "Telefast Indonesia Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 1666666500,
+      "Tanggal_Pencatatan": "2019-09-17T00:00:00"
+    },
+    "BNII": {
+      "Kode": "BNII",
+      "Nama_Perusahaan": "Bank Maybank Indonesia Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 75357433911,
+      "Tanggal_Pencatatan": "1989-11-21T00:00:00"
+    },
+    "BNLI": {
+      "Kode": "BNLI",
+      "Nama_Perusahaan": "Bank Permata Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 35819545925,
+      "Tanggal_Pencatatan": "2013-12-27T00:00:00"
+    },
+    "BOLT": {
+      "Kode": "BOLT",
+      "Nama_Perusahaan": "Garuda Metalindo Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 2343750000,
+      "Tanggal_Pencatatan": "2015-07-07T00:00:00"
+    },
+    "BPFI": {
+      "Kode": "BPFI",
+      "Nama_Perusahaan": "Woori Finance Indonesia Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 2673995362,
+      "Tanggal_Pencatatan": "2013-07-04T00:00:00"
+    },
+    "BPII": {
+      "Kode": "BPII",
+      "Nama_Perusahaan": "Batavia Prosperindo Internasio",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 9884153240,
+      "Tanggal_Pencatatan": "2014-07-08T00:00:00"
+    },
+    "BRAM": {
+      "Kode": "BRAM",
+      "Nama_Perusahaan": "Indo Kordsa Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 450056980,
+      "Tanggal_Pencatatan": "1990-09-05T00:00:00"
+    },
+    "UCID": {
+      "Kode": "UCID",
+      "Nama_Perusahaan": "Uni-Charm Indonesia Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 4156572300,
+      "Tanggal_Pencatatan": "2019-12-20T00:00:00"
+    },
+    "GLVA": {
+      "Kode": "GLVA",
+      "Nama_Perusahaan": "Galva Technologies Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 1500000000,
+      "Tanggal_Pencatatan": "2019-12-23T00:00:00"
+    },
+    "PGJO": {
+      "Kode": "PGJO",
+      "Nama_Perusahaan": "Bahtera Bumi Raya Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 795859095,
+      "Tanggal_Pencatatan": "2020-01-08T00:00:00"
+    },
+    "AMAR": {
+      "Kode": "AMAR",
+      "Nama_Perusahaan": "Bank Amar Indonesia Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 18197283760,
+      "Tanggal_Pencatatan": "2020-01-09T00:00:00"
+    },
+    "CSRA": {
+      "Kode": "CSRA",
+      "Nama_Perusahaan": "Cisadane Sawit Raya Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 2050000000,
+      "Tanggal_Pencatatan": "2020-01-09T00:00:00"
+    },
+    "INDO": {
+      "Kode": "INDO",
+      "Nama_Perusahaan": "Royalindo Investa Wijaya Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 4480741638,
+      "Tanggal_Pencatatan": "2020-01-13T00:00:00"
+    },
+    "AMOR": {
+      "Kode": "AMOR",
+      "Nama_Perusahaan": "Ashmore Asset Management Indon",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 2222222400,
+      "Tanggal_Pencatatan": "2020-01-14T00:00:00"
+    },
+    "TRIN": {
+      "Kode": "TRIN",
+      "Nama_Perusahaan": "Perintis Triniti Properti Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 4551457789,
+      "Tanggal_Pencatatan": "2020-01-15T00:00:00"
+    },
+    "POOL": {
+      "Kode": "POOL",
+      "Nama_Perusahaan": "Pool Advista Indonesia Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 2341366264,
+      "Tanggal_Pencatatan": "1991-05-20T00:00:00"
+    },
+    "PPRO": {
+      "Kode": "PPRO",
+      "Nama_Perusahaan": "PP Properti Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 61675671883,
+      "Tanggal_Pencatatan": "2015-05-19T00:00:00"
+    },
+    "PSAB": {
+      "Kode": "PSAB",
+      "Nama_Perusahaan": "J Resources Asia Pasifik Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 26460000000,
+      "Tanggal_Pencatatan": "2003-04-22T00:00:00"
+    },
+    "SMMA": {
+      "Kode": "SMMA",
+      "Nama_Perusahaan": "Sinarmas Multiartha Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 6367664717,
+      "Tanggal_Pencatatan": "1995-07-05T00:00:00"
+    },
+    "SMMT": {
+      "Kode": "SMMT",
+      "Nama_Perusahaan": "Golden Eagle Energy Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 3425000000,
+      "Tanggal_Pencatatan": "1997-12-01T00:00:00"
+    },
+    "SMRA": {
+      "Kode": "SMRA",
+      "Nama_Perusahaan": "Summarecon Agung Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 16508568358,
+      "Tanggal_Pencatatan": "2013-12-12T00:00:00"
+    },
+    "SMRU": {
+      "Kode": "SMRU",
+      "Nama_Perusahaan": "SMR Utama Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 12499385782,
+      "Tanggal_Pencatatan": "2011-10-10T00:00:00"
+    },
+    "SMSM": {
+      "Kode": "SMSM",
+      "Nama_Perusahaan": "Selamat Sempurna Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 5758675440,
+      "Tanggal_Pencatatan": "1996-09-09T00:00:00"
+    },
+    "SOCI": {
+      "Kode": "SOCI",
+      "Nama_Perusahaan": "Soechi Lines Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 7059000000,
+      "Tanggal_Pencatatan": "2014-12-03T00:00:00"
+    },
+    "SONA": {
+      "Kode": "SONA",
+      "Nama_Perusahaan": "Sona Topas Tourism Industry Tb",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 662400000,
+      "Tanggal_Pencatatan": "1992-07-21T00:00:00"
+    },
+    "NELY": {
+      "Kode": "NELY",
+      "Nama_Perusahaan": "Pelayaran Nelly Dwi Putri Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 2350000000,
+      "Tanggal_Pencatatan": "2012-10-11T00:00:00"
+    },
+    "NIKL": {
+      "Kode": "NIKL",
+      "Nama_Perusahaan": "Pelat Timah Nusantara Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 2523350000,
+      "Tanggal_Pencatatan": "2009-12-14T00:00:00"
+    },
+    "NIRO": {
+      "Kode": "NIRO",
+      "Nama_Perusahaan": "City Retail Developments Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 22198871804,
+      "Tanggal_Pencatatan": "2012-09-13T00:00:00"
+    },
+    "NISP": {
+      "Kode": "NISP",
+      "Nama_Perusahaan": "Bank OCBC NISP Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 22715776032,
+      "Tanggal_Pencatatan": "1994-10-20T00:00:00"
+    },
+    "NOBU": {
+      "Kode": "NOBU",
+      "Nama_Perusahaan": "Bank Nationalnobu Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 7403659460,
+      "Tanggal_Pencatatan": "2013-05-20T00:00:00"
+    },
+    "NRCA": {
+      "Kode": "NRCA",
+      "Nama_Perusahaan": "Nusa Raya Cipta Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 2496258344,
+      "Tanggal_Pencatatan": "2013-06-27T00:00:00"
+    },
+    "OCAP": {
+      "Kode": "OCAP",
+      "Nama_Perusahaan": "Onix Capital Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 273200000,
+      "Tanggal_Pencatatan": "2003-10-10T00:00:00"
+    },
+    "OKAS": {
+      "Kode": "OKAS",
+      "Nama_Perusahaan": "Ancora Indonesia Resources Tbk",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 2373449165,
+      "Tanggal_Pencatatan": "2006-03-29T00:00:00"
+    },
+    "BSSR": {
+      "Kode": "BSSR",
+      "Nama_Perusahaan": "Baramulti Suksessarana Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 2616500000,
+      "Tanggal_Pencatatan": "2012-11-08T00:00:00"
+    },
+    "BSWD": {
+      "Kode": "BSWD",
+      "Nama_Perusahaan": "Bank Of India Indonesia Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 3651978177,
+      "Tanggal_Pencatatan": "2002-05-01T00:00:00"
+    },
+    "BTEK": {
+      "Kode": "BTEK",
+      "Nama_Perusahaan": "Bumi Teknokultura Unggul Tbk",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 46277496376,
+      "Tanggal_Pencatatan": "2004-05-14T00:00:00"
+    },
+    "BTEL": {
+      "Kode": "BTEL",
+      "Nama_Perusahaan": "Bakrie Telecom Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 61847903535,
+      "Tanggal_Pencatatan": "2006-02-03T00:00:00"
+    },
+    "BTON": {
+      "Kode": "BTON",
+      "Nama_Perusahaan": "Betonjaya Manunggal Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 720000000,
+      "Tanggal_Pencatatan": "2001-07-18T00:00:00"
+    },
+    "BTPN": {
+      "Kode": "BTPN",
+      "Nama_Perusahaan": "Bank SMBC Indonesia Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 10536203690,
+      "Tanggal_Pencatatan": "2013-03-06T00:00:00"
+    },
+    "BUDI": {
+      "Kode": "BUDI",
+      "Nama_Perusahaan": "Budi Starch & Sweetener Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 4498997362,
+      "Tanggal_Pencatatan": "1995-05-08T00:00:00"
+    },
+    "FORU": {
+      "Kode": "FORU",
+      "Nama_Perusahaan": "Fortune Indonesia Tbk",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 170075257380,
+      "Tanggal_Pencatatan": "2002-01-17T00:00:00"
+    },
+    "FPNI": {
+      "Kode": "FPNI",
+      "Nama_Perusahaan": "Lotte Chemical Titan Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 5566414000,
+      "Tanggal_Pencatatan": "2002-03-21T00:00:00"
+    },
+    "GAMA": {
+      "Kode": "GAMA",
+      "Nama_Perusahaan": "Aksara Global Development Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 10011027656,
+      "Tanggal_Pencatatan": "2012-07-11T00:00:00"
+    },
+    "GDST": {
+      "Kode": "GDST",
+      "Nama_Perusahaan": "Gunawan Dianjaya Steel Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 9242500000,
+      "Tanggal_Pencatatan": "2009-12-23T00:00:00"
+    },
+    "GDYR": {
+      "Kode": "GDYR",
+      "Nama_Perusahaan": "Goodyear Indonesia Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 410000000,
+      "Tanggal_Pencatatan": "1980-12-22T00:00:00"
+    },
+    "GEMA": {
+      "Kode": "GEMA",
+      "Nama_Perusahaan": "Gema Grahasarana Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 1600000000,
+      "Tanggal_Pencatatan": "2002-08-12T00:00:00"
+    },
+    "GEMS": {
+      "Kode": "GEMS",
+      "Nama_Perusahaan": "Golden Energy Mines Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 5882353000,
+      "Tanggal_Pencatatan": "2011-11-17T00:00:00"
+    },
+    "MNCN": {
+      "Kode": "MNCN",
+      "Nama_Perusahaan": "Media Nusantara Citra Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 15049787710,
+      "Tanggal_Pencatatan": "2007-06-22T00:00:00"
+    },
+    "MPMX": {
+      "Kode": "MPMX",
+      "Nama_Perusahaan": "Mitra Pinasthika Mustika Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 4386963276,
+      "Tanggal_Pencatatan": "2013-05-29T00:00:00"
+    },
+    "MPPA": {
+      "Kode": "MPPA",
+      "Nama_Perusahaan": "Matahari Putra Prima Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 33828872408,
+      "Tanggal_Pencatatan": "1992-12-21T00:00:00"
+    },
+    "MRAT": {
+      "Kode": "MRAT",
+      "Nama_Perusahaan": "Mustika Ratu Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 428000000,
+      "Tanggal_Pencatatan": "1995-07-27T00:00:00"
+    },
+    "MREI": {
+      "Kode": "MREI",
+      "Nama_Perusahaan": "Maskapai Reasuransi Indonesia ",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 517791681,
+      "Tanggal_Pencatatan": "1989-09-04T00:00:00"
+    },
+    "MSKY": {
+      "Kode": "MSKY",
+      "Nama_Perusahaan": "MNC Sky Vision Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 1994370480,
+      "Tanggal_Pencatatan": "2012-07-09T00:00:00"
+    },
+    "MTDL": {
+      "Kode": "MTDL",
+      "Nama_Perusahaan": "Metrodata Electronics Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 12276884585,
+      "Tanggal_Pencatatan": "1990-04-09T00:00:00"
+    },
+    "MTFN": {
+      "Kode": "MTFN",
+      "Nama_Perusahaan": "Capitalinc Investment Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 31842082852,
+      "Tanggal_Pencatatan": "1990-04-16T00:00:00"
+    },
+    "PEGE": {
+      "Kode": "PEGE",
+      "Nama_Perusahaan": "Panca Global Kapital Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 3777889408,
+      "Tanggal_Pencatatan": "2005-06-24T00:00:00"
+    },
+    "PGAS": {
+      "Kode": "PGAS",
+      "Nama_Perusahaan": "Perusahaan Gas Negara (Persero",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 24241508196,
+      "Tanggal_Pencatatan": "2003-12-15T00:00:00"
+    },
+    "PGLI": {
+      "Kode": "PGLI",
+      "Nama_Perusahaan": "Pembangunan Graha Lestari Inda",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 488000000,
+      "Tanggal_Pencatatan": "2000-04-05T00:00:00"
+    },
+    "PICO": {
+      "Kode": "PICO",
+      "Nama_Perusahaan": "Pelangi Indah Canindo Tbk",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 568375000,
+      "Tanggal_Pencatatan": "1996-09-23T00:00:00"
+    },
+    "PJAA": {
+      "Kode": "PJAA",
+      "Nama_Perusahaan": "Pembangunan Jaya Ancol Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 1599999996,
+      "Tanggal_Pencatatan": "2004-07-02T00:00:00"
+    },
+    "PKPK": {
+      "Kode": "PKPK",
+      "Nama_Perusahaan": "Paragon Karya Perkasa Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 1200000000,
+      "Tanggal_Pencatatan": "2007-07-11T00:00:00"
+    },
+    "ASMI": {
+      "Kode": "ASMI",
+      "Nama_Perusahaan": "Asuransi Maximus Graha Persada",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 8958380460,
+      "Tanggal_Pencatatan": "2014-01-16T00:00:00"
+    },
+    "ASRI": {
+      "Kode": "ASRI",
+      "Nama_Perusahaan": "Alam Sutera Realty Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 19649411888,
+      "Tanggal_Pencatatan": "2007-12-18T00:00:00"
+    },
+    "ASRM": {
+      "Kode": "ASRM",
+      "Nama_Perusahaan": "Asuransi Ramayana Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 1277992036,
+      "Tanggal_Pencatatan": "1990-03-19T00:00:00"
+    },
+    "ASSA": {
+      "Kode": "ASSA",
+      "Nama_Perusahaan": "Adi Sarana Armada Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 3691137517,
+      "Tanggal_Pencatatan": "2012-11-12T00:00:00"
+    },
+    "ATIC": {
+      "Kode": "ATIC",
+      "Nama_Perusahaan": "Anabatic Technologies Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 2894201693,
+      "Tanggal_Pencatatan": "2015-07-08T00:00:00"
+    },
+    "AUTO": {
+      "Kode": "AUTO",
+      "Nama_Perusahaan": "Astra Otoparts Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 4819733000,
+      "Tanggal_Pencatatan": "1998-06-15T00:00:00"
+    },
+    "BABP": {
+      "Kode": "BABP",
+      "Nama_Perusahaan": "Bank MNC Internasional Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 44014333126,
+      "Tanggal_Pencatatan": "2002-07-15T00:00:00"
+    },
+    "BACA": {
+      "Kode": "BACA",
+      "Nama_Perusahaan": "Bank Capital Indonesia Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 19753494636,
+      "Tanggal_Pencatatan": "2007-10-04T00:00:00"
+    },
+    "IPAC": {
+      "Kode": "IPAC",
+      "Nama_Perusahaan": "Era Graharealty Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 949868500,
+      "Tanggal_Pencatatan": "2021-06-30T00:00:00"
+    },
+    "MASB": {
+      "Kode": "MASB",
+      "Nama_Perusahaan": "Bank Multiarta Sentosa Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 1387737233,
+      "Tanggal_Pencatatan": "2021-06-30T00:00:00"
+    },
+    "BMHS": {
+      "Kode": "BMHS",
+      "Nama_Perusahaan": "Bundamedik Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 8603416176,
+      "Tanggal_Pencatatan": "2021-07-06T00:00:00"
+    },
+    "FLMC": {
+      "Kode": "FLMC",
+      "Nama_Perusahaan": "Falmaco Nonwoven Industri Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 781250000,
+      "Tanggal_Pencatatan": "2021-07-08T00:00:00"
+    },
+    "NICL": {
+      "Kode": "NICL",
+      "Nama_Perusahaan": "PAM Mineral Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 10635644907,
+      "Tanggal_Pencatatan": "2021-07-09T00:00:00"
+    },
+    "UVCR": {
+      "Kode": "UVCR",
+      "Nama_Perusahaan": "Trimegah Karya Pratama Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 2000144838,
+      "Tanggal_Pencatatan": "2021-07-27T00:00:00"
+    },
+    "BUKA": {
+      "Kode": "BUKA",
+      "Nama_Perusahaan": "Bukalapak.com Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 103167090767,
+      "Tanggal_Pencatatan": "2021-08-06T00:00:00"
     },
     "AIMS": {
       "Kode": "AIMS",
@@ -383,77 +1215,13 @@
       "Saham_Beredar": 1400000000,
       "Tanggal_Pencatatan": "2003-12-23T00:00:00"
     },
-    "ASMI": {
-      "Kode": "ASMI",
-      "Nama_Perusahaan": "Asuransi Maximus Graha Persada",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 8958380460,
-      "Tanggal_Pencatatan": "2014-01-16T00:00:00"
-    },
-    "ASRI": {
-      "Kode": "ASRI",
-      "Nama_Perusahaan": "Alam Sutera Realty Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 19649411888,
-      "Tanggal_Pencatatan": "2007-12-18T00:00:00"
-    },
-    "ASRM": {
-      "Kode": "ASRM",
-      "Nama_Perusahaan": "Asuransi Ramayana Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 1277992036,
-      "Tanggal_Pencatatan": "1990-03-19T00:00:00"
-    },
-    "ASSA": {
-      "Kode": "ASSA",
-      "Nama_Perusahaan": "Adi Sarana Armada Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 3691137517,
-      "Tanggal_Pencatatan": "2012-11-12T00:00:00"
-    },
-    "ATIC": {
-      "Kode": "ATIC",
-      "Nama_Perusahaan": "Anabatic Technologies Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 2894201693,
-      "Tanggal_Pencatatan": "2015-07-08T00:00:00"
-    },
-    "AUTO": {
-      "Kode": "AUTO",
-      "Nama_Perusahaan": "Astra Otoparts Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 4819733000,
-      "Tanggal_Pencatatan": "1998-06-15T00:00:00"
-    },
-    "BABP": {
-      "Kode": "BABP",
-      "Nama_Perusahaan": "Bank MNC Internasional Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 44014333126,
-      "Tanggal_Pencatatan": "2002-07-15T00:00:00"
-    },
-    "BACA": {
-      "Kode": "BACA",
-      "Nama_Perusahaan": "Bank Capital Indonesia Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 19753494636,
-      "Tanggal_Pencatatan": "2007-10-04T00:00:00"
-    },
     "BAJA": {
       "Kode": "BAJA",
       "Nama_Perusahaan": "Saranacentral Bajatama Tbk.",
       "Sektor": "",
       "Papan_Pencatatan": "",
       "Saham_Beredar": 2700000000,
-      "Tanggal_Pencatatan": "2011-12-21T00:00:00"
+      "Tanggal_Pencatatan": "2008-08-12T00:00:00"
     },
     "BALI": {
       "Kode": "BALI",
@@ -557,7 +1325,7 @@
       "Sektor": "",
       "Papan_Pencatatan": "",
       "Saham_Beredar": 13894099969,
-      "Tanggal_Pencatatan": "2009-12-17T00:00:00"
+      "Tanggal_Pencatatan": "2013-03-28T00:00:00"
     },
     "BBYB": {
       "Kode": "BBYB",
@@ -621,7 +1389,7 @@
       "Sektor": "",
       "Papan_Pencatatan": "",
       "Saham_Beredar": 15039383620,
-      "Tanggal_Pencatatan": "1990-05-16T00:00:00"
+      "Tanggal_Pencatatan": "2014-03-10T00:00:00"
     },
     "BGTG": {
       "Kode": "BGTG",
@@ -756,7 +1524,7 @@
       "Nama_Perusahaan": "Bank Kasikorn Indonesia Tbk.",
       "Sektor": "",
       "Papan_Pencatatan": "",
-      "Saham_Beredar": 17921635680,
+      "Saham_Beredar": 17922146087,
       "Tanggal_Pencatatan": "2013-07-11T00:00:00"
     },
     "BMRI": {
@@ -805,55 +1573,7 @@
       "Sektor": "",
       "Papan_Pencatatan": "",
       "Saham_Beredar": 24890783784,
-      "Tanggal_Pencatatan": "1989-11-29T00:00:00"
-    },
-    "BNII": {
-      "Kode": "BNII",
-      "Nama_Perusahaan": "Bank Maybank Indonesia Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 75357433911,
-      "Tanggal_Pencatatan": "1989-11-21T00:00:00"
-    },
-    "BNLI": {
-      "Kode": "BNLI",
-      "Nama_Perusahaan": "Bank Permata Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 35819545925,
-      "Tanggal_Pencatatan": "1990-01-15T00:00:00"
-    },
-    "BOLT": {
-      "Kode": "BOLT",
-      "Nama_Perusahaan": "Garuda Metalindo Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 2343750000,
-      "Tanggal_Pencatatan": "2015-07-07T00:00:00"
-    },
-    "BPFI": {
-      "Kode": "BPFI",
-      "Nama_Perusahaan": "Woori Finance Indonesia Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 2673995362,
-      "Tanggal_Pencatatan": "2009-06-01T00:00:00"
-    },
-    "BPII": {
-      "Kode": "BPII",
-      "Nama_Perusahaan": "Batavia Prosperindo Internasio",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 9884153240,
-      "Tanggal_Pencatatan": "2014-07-08T00:00:00"
-    },
-    "BRAM": {
-      "Kode": "BRAM",
-      "Nama_Perusahaan": "Indo Kordsa Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 450056980,
-      "Tanggal_Pencatatan": "1990-09-05T00:00:00"
+      "Tanggal_Pencatatan": "2013-11-21T00:00:00"
     },
     "BRMS": {
       "Kode": "BRMS",
@@ -895,62 +1615,6 @@
       "Saham_Beredar": 19517921842,
       "Tanggal_Pencatatan": "2010-12-13T00:00:00"
     },
-    "BSSR": {
-      "Kode": "BSSR",
-      "Nama_Perusahaan": "Baramulti Suksessarana Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 2616500000,
-      "Tanggal_Pencatatan": "2012-11-08T00:00:00"
-    },
-    "BSWD": {
-      "Kode": "BSWD",
-      "Nama_Perusahaan": "Bank Of India Indonesia Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 3651978177,
-      "Tanggal_Pencatatan": "2002-05-01T00:00:00"
-    },
-    "BTEK": {
-      "Kode": "BTEK",
-      "Nama_Perusahaan": "Bumi Teknokultura Unggul Tbk",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 46277496376,
-      "Tanggal_Pencatatan": "2004-05-14T00:00:00"
-    },
-    "BTEL": {
-      "Kode": "BTEL",
-      "Nama_Perusahaan": "Bakrie Telecom Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 61847903535,
-      "Tanggal_Pencatatan": "2006-02-03T00:00:00"
-    },
-    "BTON": {
-      "Kode": "BTON",
-      "Nama_Perusahaan": "Betonjaya Manunggal Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 720000000,
-      "Tanggal_Pencatatan": "2001-07-18T00:00:00"
-    },
-    "BTPN": {
-      "Kode": "BTPN",
-      "Nama_Perusahaan": "Bank SMBC Indonesia Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 10536203690,
-      "Tanggal_Pencatatan": "2008-03-12T00:00:00"
-    },
-    "BUDI": {
-      "Kode": "BUDI",
-      "Nama_Perusahaan": "Budi Starch & Sweetener Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 4498997362,
-      "Tanggal_Pencatatan": "1995-05-08T00:00:00"
-    },
     "BUKK": {
       "Kode": "BUKK",
       "Nama_Perusahaan": "Bukaka Teknik Utama Tbk.",
@@ -989,7 +1653,7 @@
       "Sektor": "",
       "Papan_Pencatatan": "",
       "Saham_Beredar": 18235266754,
-      "Tanggal_Pencatatan": "1999-06-30T00:00:00"
+      "Tanggal_Pencatatan": "2013-06-28T00:00:00"
     },
     "BWPT": {
       "Kode": "BWPT",
@@ -997,7 +1661,7 @@
       "Sektor": "",
       "Papan_Pencatatan": "",
       "Saham_Beredar": 31525291000,
-      "Tanggal_Pencatatan": "2009-10-27T00:00:00"
+      "Tanggal_Pencatatan": "1970-01-01T00:00:00"
     },
     "BYAN": {
       "Kode": "BYAN",
@@ -1005,63 +1669,7 @@
       "Sektor": "",
       "Papan_Pencatatan": "",
       "Saham_Beredar": 33333335000,
-      "Tanggal_Pencatatan": "2008-08-12T00:00:00"
-    },
-    "CANI": {
-      "Kode": "CANI",
-      "Nama_Perusahaan": "Capitol Nusantara Indonesia Tb",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 833440000,
-      "Tanggal_Pencatatan": "2014-01-16T00:00:00"
-    },
-    "CASS": {
-      "Kode": "CASS",
-      "Nama_Perusahaan": "Cahaya Aero Services Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 2086950000,
-      "Tanggal_Pencatatan": "2011-12-05T00:00:00"
-    },
-    "CEKA": {
-      "Kode": "CEKA",
-      "Nama_Perusahaan": "Wilmar Cahaya Indonesia Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 595000000,
-      "Tanggal_Pencatatan": "1996-07-09T00:00:00"
-    },
-    "CENT": {
-      "Kode": "CENT",
-      "Nama_Perusahaan": "Centratama Telekomunikasi Indo",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 31183464900,
-      "Tanggal_Pencatatan": "2001-11-01T00:00:00"
-    },
-    "CFIN": {
-      "Kode": "CFIN",
-      "Nama_Perusahaan": "Clipan Finance Indonesia Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 3984520457,
-      "Tanggal_Pencatatan": "1990-08-27T00:00:00"
-    },
-    "CINT": {
-      "Kode": "CINT",
-      "Nama_Perusahaan": "Chitose Internasional Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 1000000000,
-      "Tanggal_Pencatatan": "2014-06-27T00:00:00"
-    },
-    "CITA": {
-      "Kode": "CITA",
-      "Nama_Perusahaan": "Cita Mineral Investindo Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 3960361250,
-      "Tanggal_Pencatatan": "2002-03-20T00:00:00"
+      "Tanggal_Pencatatan": "2011-12-21T00:00:00"
     },
     "CLPI": {
       "Kode": "CLPI",
@@ -1207,62 +1815,6 @@
       "Saham_Beredar": 48198111100,
       "Tanggal_Pencatatan": "2015-05-29T00:00:00"
     },
-    "DNAR": {
-      "Kode": "DNAR",
-      "Nama_Perusahaan": "Bank Oke Indonesia Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 16721891185,
-      "Tanggal_Pencatatan": "2014-07-11T00:00:00"
-    },
-    "DNET": {
-      "Kode": "DNET",
-      "Nama_Perusahaan": "Indoritel Makmur Internasional",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 14184000000,
-      "Tanggal_Pencatatan": "2000-12-11T00:00:00"
-    },
-    "DOID": {
-      "Kode": "DOID",
-      "Nama_Perusahaan": "BUMA Internasional Grup Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 7651007132,
-      "Tanggal_Pencatatan": "2001-06-15T00:00:00"
-    },
-    "DPNS": {
-      "Kode": "DPNS",
-      "Nama_Perusahaan": "Duta Pertiwi Nusantara Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 331129952,
-      "Tanggal_Pencatatan": "1990-08-08T00:00:00"
-    },
-    "DSFI": {
-      "Kode": "DSFI",
-      "Nama_Perusahaan": "Dharma Samudera Fishing Indust",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 1857135500,
-      "Tanggal_Pencatatan": "2000-03-24T00:00:00"
-    },
-    "DSNG": {
-      "Kode": "DSNG",
-      "Nama_Perusahaan": "Dharma Satya Nusantara Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 10599842400,
-      "Tanggal_Pencatatan": "2013-06-14T00:00:00"
-    },
-    "DSSA": {
-      "Kode": "DSSA",
-      "Nama_Perusahaan": "Dian Swastatika Sentosa Tbk",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 192638080000,
-      "Tanggal_Pencatatan": "2009-12-10T00:00:00"
-    },
     "DUTI": {
       "Kode": "DUTI",
       "Nama_Perusahaan": "Duta Pertiwi Tbk",
@@ -1333,7 +1885,7 @@
       "Sektor": "",
       "Papan_Pencatatan": "",
       "Saham_Beredar": 61426451483,
-      "Tanggal_Pencatatan": "1970-01-01T00:00:00"
+      "Tanggal_Pencatatan": "2010-01-12T00:00:00"
     },
     "ENRG": {
       "Kode": "ENRG",
@@ -1341,7 +1893,7 @@
       "Sektor": "",
       "Papan_Pencatatan": "",
       "Saham_Beredar": 39846815625,
-      "Tanggal_Pencatatan": "1970-01-01T00:00:00"
+      "Tanggal_Pencatatan": "2004-06-07T00:00:00"
     },
     "EPMT": {
       "Kode": "EPMT",
@@ -1430,62 +1982,6 @@
       "Papan_Pencatatan": "",
       "Saham_Beredar": 6400000000,
       "Tanggal_Pencatatan": "2000-06-30T00:00:00"
-    },
-    "FORU": {
-      "Kode": "FORU",
-      "Nama_Perusahaan": "Fortune Indonesia Tbk",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 170075257380,
-      "Tanggal_Pencatatan": "2002-01-17T00:00:00"
-    },
-    "FPNI": {
-      "Kode": "FPNI",
-      "Nama_Perusahaan": "Lotte Chemical Titan Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 5566414000,
-      "Tanggal_Pencatatan": "2002-03-21T00:00:00"
-    },
-    "GAMA": {
-      "Kode": "GAMA",
-      "Nama_Perusahaan": "Aksara Global Development Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 10011027656,
-      "Tanggal_Pencatatan": "2012-07-11T00:00:00"
-    },
-    "GDST": {
-      "Kode": "GDST",
-      "Nama_Perusahaan": "Gunawan Dianjaya Steel Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 9242500000,
-      "Tanggal_Pencatatan": "2009-12-23T00:00:00"
-    },
-    "GDYR": {
-      "Kode": "GDYR",
-      "Nama_Perusahaan": "Goodyear Indonesia Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 410000000,
-      "Tanggal_Pencatatan": "1980-12-22T00:00:00"
-    },
-    "GEMA": {
-      "Kode": "GEMA",
-      "Nama_Perusahaan": "Gema Grahasarana Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 1600000000,
-      "Tanggal_Pencatatan": "2002-08-12T00:00:00"
-    },
-    "GEMS": {
-      "Kode": "GEMS",
-      "Nama_Perusahaan": "Golden Energy Mines Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 5882353000,
-      "Tanggal_Pencatatan": "2011-11-17T00:00:00"
     },
     "GGRM": {
       "Kode": "GGRM",
@@ -1631,62 +2127,6 @@
       "Saham_Beredar": 22212194782,
       "Tanggal_Pencatatan": "2008-07-17T00:00:00"
     },
-    "HOTL": {
-      "Kode": "HOTL",
-      "Nama_Perusahaan": "Saraswati Griya Lestari Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 3550001452,
-      "Tanggal_Pencatatan": "2013-01-10T00:00:00"
-    },
-    "HRUM": {
-      "Kode": "HRUM",
-      "Nama_Perusahaan": "Harum Energy Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 13518100000,
-      "Tanggal_Pencatatan": "2010-10-06T00:00:00"
-    },
-    "IATA": {
-      "Kode": "IATA",
-      "Nama_Perusahaan": "Karya Pacific Energy Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 31275829981,
-      "Tanggal_Pencatatan": "2006-09-13T00:00:00"
-    },
-    "IBFN": {
-      "Kode": "IBFN",
-      "Nama_Perusahaan": "Intan Baru Prana Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 1517332349,
-      "Tanggal_Pencatatan": "2014-12-22T00:00:00"
-    },
-    "IBST": {
-      "Kode": "IBST",
-      "Nama_Perusahaan": "Inti Bangun Sejahtera Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 1350904927,
-      "Tanggal_Pencatatan": "2012-08-31T00:00:00"
-    },
-    "ICBP": {
-      "Kode": "ICBP",
-      "Nama_Perusahaan": "Indofood CBP Sukses Makmur Tbk",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 11661908000,
-      "Tanggal_Pencatatan": "2010-10-07T00:00:00"
-    },
-    "ICON": {
-      "Kode": "ICON",
-      "Nama_Perusahaan": "Island Concepts Indonesia Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 1089750000,
-      "Tanggal_Pencatatan": "2005-07-08T00:00:00"
-    },
     "IGAR": {
       "Kode": "IGAR",
       "Nama_Perusahaan": "Champion Pacific Indonesia Tbk",
@@ -1734,70 +2174,6 @@
       "Papan_Pencatatan": "",
       "Saham_Beredar": 10849262500,
       "Tanggal_Pencatatan": "2013-12-10T00:00:00"
-    },
-    "IMPC": {
-      "Kode": "IMPC",
-      "Nama_Perusahaan": "Impack Pratama Industri Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 54907000000,
-      "Tanggal_Pencatatan": "2014-12-17T00:00:00"
-    },
-    "INAF": {
-      "Kode": "INAF",
-      "Nama_Perusahaan": "Indofarma Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 3099267500,
-      "Tanggal_Pencatatan": "2001-04-17T00:00:00"
-    },
-    "INAI": {
-      "Kode": "INAI",
-      "Nama_Perusahaan": "Indal Aluminium Industry Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 633600000,
-      "Tanggal_Pencatatan": "1994-12-05T00:00:00"
-    },
-    "INCI": {
-      "Kode": "INCI",
-      "Nama_Perusahaan": "Intanwijaya Internasional Tbk",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 207656617,
-      "Tanggal_Pencatatan": "1990-07-24T00:00:00"
-    },
-    "INCO": {
-      "Kode": "INCO",
-      "Nama_Perusahaan": "Vale Indonesia Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 10539784534,
-      "Tanggal_Pencatatan": "1990-05-16T00:00:00"
-    },
-    "INDF": {
-      "Kode": "INDF",
-      "Nama_Perusahaan": "Indofood Sukses Makmur Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 8780426500,
-      "Tanggal_Pencatatan": "1994-07-14T00:00:00"
-    },
-    "INDR": {
-      "Kode": "INDR",
-      "Nama_Perusahaan": "Indo-Rama Synthetics Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 654351707,
-      "Tanggal_Pencatatan": "1990-08-03T00:00:00"
-    },
-    "INDS": {
-      "Kode": "INDS",
-      "Nama_Perusahaan": "Indospring Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 6562497100,
-      "Tanggal_Pencatatan": "1990-08-10T00:00:00"
     },
     "INDX": {
       "Kode": "INDX",
@@ -1965,7 +2341,7 @@
       "Sektor": "",
       "Papan_Pencatatan": "",
       "Saham_Beredar": 7257871200,
-      "Tanggal_Pencatatan": "2007-11-12T00:00:00"
+      "Tanggal_Pencatatan": "2013-09-30T00:00:00"
     },
     "JSPT": {
       "Kode": "JSPT",
@@ -2261,7 +2637,7 @@
       "Sektor": "",
       "Papan_Pencatatan": "",
       "Saham_Beredar": 1560000000,
-      "Tanggal_Pencatatan": "1997-07-21T00:00:00"
+      "Tanggal_Pencatatan": "2013-06-20T00:00:00"
     },
     "MAGP": {
       "Kode": "MAGP",
@@ -2404,7 +2780,7 @@
       "Nama_Perusahaan": "Magna Investama Mandiri Tbk.",
       "Sektor": "",
       "Papan_Pencatatan": "",
-      "Saham_Beredar": 3411195464,
+      "Saham_Beredar": 3411221064,
       "Tanggal_Pencatatan": "2014-07-08T00:00:00"
     },
     "MICE": {
@@ -2495,70 +2871,6 @@
       "Saham_Beredar": 6889134608,
       "Tanggal_Pencatatan": "2015-06-12T00:00:00"
     },
-    "MNCN": {
-      "Kode": "MNCN",
-      "Nama_Perusahaan": "Media Nusantara Citra Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 15049787710,
-      "Tanggal_Pencatatan": "2007-06-22T00:00:00"
-    },
-    "MPMX": {
-      "Kode": "MPMX",
-      "Nama_Perusahaan": "Mitra Pinasthika Mustika Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 4386963276,
-      "Tanggal_Pencatatan": "2013-05-29T00:00:00"
-    },
-    "MPPA": {
-      "Kode": "MPPA",
-      "Nama_Perusahaan": "Matahari Putra Prima Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 33828872408,
-      "Tanggal_Pencatatan": "1992-12-21T00:00:00"
-    },
-    "MRAT": {
-      "Kode": "MRAT",
-      "Nama_Perusahaan": "Mustika Ratu Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 428000000,
-      "Tanggal_Pencatatan": "1995-07-27T00:00:00"
-    },
-    "MREI": {
-      "Kode": "MREI",
-      "Nama_Perusahaan": "Maskapai Reasuransi Indonesia ",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 517791681,
-      "Tanggal_Pencatatan": "1989-09-04T00:00:00"
-    },
-    "MSKY": {
-      "Kode": "MSKY",
-      "Nama_Perusahaan": "MNC Sky Vision Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 1994370480,
-      "Tanggal_Pencatatan": "2012-07-09T00:00:00"
-    },
-    "MTDL": {
-      "Kode": "MTDL",
-      "Nama_Perusahaan": "Metrodata Electronics Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 12276884585,
-      "Tanggal_Pencatatan": "1990-04-09T00:00:00"
-    },
-    "MTFN": {
-      "Kode": "MTFN",
-      "Nama_Perusahaan": "Capitalinc Investment Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 31842082852,
-      "Tanggal_Pencatatan": "1990-04-16T00:00:00"
-    },
     "MTLA": {
       "Kode": "MTLA",
       "Nama_Perusahaan": "Metropolitan Land Tbk.",
@@ -2598,70 +2910,6 @@
       "Papan_Pencatatan": "",
       "Saham_Beredar": 7747281949,
       "Tanggal_Pencatatan": "1989-10-10T00:00:00"
-    },
-    "NELY": {
-      "Kode": "NELY",
-      "Nama_Perusahaan": "Pelayaran Nelly Dwi Putri Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 2350000000,
-      "Tanggal_Pencatatan": "2012-10-11T00:00:00"
-    },
-    "NIKL": {
-      "Kode": "NIKL",
-      "Nama_Perusahaan": "Pelat Timah Nusantara Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 2523350000,
-      "Tanggal_Pencatatan": "2009-12-14T00:00:00"
-    },
-    "NIRO": {
-      "Kode": "NIRO",
-      "Nama_Perusahaan": "City Retail Developments Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 22198871804,
-      "Tanggal_Pencatatan": "2012-09-13T00:00:00"
-    },
-    "NISP": {
-      "Kode": "NISP",
-      "Nama_Perusahaan": "Bank OCBC NISP Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 22715776032,
-      "Tanggal_Pencatatan": "1994-10-20T00:00:00"
-    },
-    "NOBU": {
-      "Kode": "NOBU",
-      "Nama_Perusahaan": "Bank Nationalnobu Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 7403659460,
-      "Tanggal_Pencatatan": "2013-05-20T00:00:00"
-    },
-    "NRCA": {
-      "Kode": "NRCA",
-      "Nama_Perusahaan": "Nusa Raya Cipta Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 2496258344,
-      "Tanggal_Pencatatan": "2013-06-27T00:00:00"
-    },
-    "OCAP": {
-      "Kode": "OCAP",
-      "Nama_Perusahaan": "Onix Capital Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 273200000,
-      "Tanggal_Pencatatan": "2003-10-10T00:00:00"
-    },
-    "OKAS": {
-      "Kode": "OKAS",
-      "Nama_Perusahaan": "Ancora Indonesia Resources Tbk",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 2373449165,
-      "Tanggal_Pencatatan": "2006-03-29T00:00:00"
     },
     "OMRE": {
       "Kode": "OMRE",
@@ -2719,54 +2967,6 @@
       "Saham_Beredar": 715000000,
       "Tanggal_Pencatatan": "2008-07-08T00:00:00"
     },
-    "PEGE": {
-      "Kode": "PEGE",
-      "Nama_Perusahaan": "Panca Global Kapital Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 3777889408,
-      "Tanggal_Pencatatan": "2005-06-24T00:00:00"
-    },
-    "PGAS": {
-      "Kode": "PGAS",
-      "Nama_Perusahaan": "Perusahaan Gas Negara (Persero",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 24241508196,
-      "Tanggal_Pencatatan": "2003-12-15T00:00:00"
-    },
-    "PGLI": {
-      "Kode": "PGLI",
-      "Nama_Perusahaan": "Pembangunan Graha Lestari Inda",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 488000000,
-      "Tanggal_Pencatatan": "2000-04-05T00:00:00"
-    },
-    "PICO": {
-      "Kode": "PICO",
-      "Nama_Perusahaan": "Pelangi Indah Canindo Tbk",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 568375000,
-      "Tanggal_Pencatatan": "1996-09-23T00:00:00"
-    },
-    "PJAA": {
-      "Kode": "PJAA",
-      "Nama_Perusahaan": "Pembangunan Jaya Ancol Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 1599999996,
-      "Tanggal_Pencatatan": "2004-07-02T00:00:00"
-    },
-    "PKPK": {
-      "Kode": "PKPK",
-      "Nama_Perusahaan": "Paragon Karya Perkasa Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 1200000000,
-      "Tanggal_Pencatatan": "2007-07-11T00:00:00"
-    },
     "PLIN": {
       "Kode": "PLIN",
       "Nama_Perusahaan": "Plaza Indonesia Realty Tbk.",
@@ -2823,30 +3023,6 @@
       "Saham_Beredar": 2495753334,
       "Tanggal_Pencatatan": "1991-03-12T00:00:00"
     },
-    "POOL": {
-      "Kode": "POOL",
-      "Nama_Perusahaan": "Pool Advista Indonesia Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 2341366264,
-      "Tanggal_Pencatatan": "1991-05-20T00:00:00"
-    },
-    "PPRO": {
-      "Kode": "PPRO",
-      "Nama_Perusahaan": "PP Properti Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 61675671883,
-      "Tanggal_Pencatatan": "2015-05-19T00:00:00"
-    },
-    "PSAB": {
-      "Kode": "PSAB",
-      "Nama_Perusahaan": "J Resources Asia Pasifik Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 26460000000,
-      "Tanggal_Pencatatan": "2003-04-22T00:00:00"
-    },
     "PSDN": {
       "Kode": "PSDN",
       "Nama_Perusahaan": "Prasidha Aneka Niaga Tbk",
@@ -2885,7 +3061,7 @@
       "Sektor": "",
       "Papan_Pencatatan": "",
       "Saham_Beredar": 6199897354,
-      "Tanggal_Pencatatan": "2010-02-09T00:00:00"
+      "Tanggal_Pencatatan": "2013-03-20T00:00:00"
     },
     "PTRO": {
       "Kode": "PTRO",
@@ -2932,7 +3108,7 @@
       "Nama_Perusahaan": "Pyridam Farma Tbk",
       "Sektor": "",
       "Papan_Pencatatan": "",
-      "Saham_Beredar": 11236752641,
+      "Saham_Beredar": 11236752719,
       "Tanggal_Pencatatan": "2001-10-16T00:00:00"
     },
     "RAJA": {
@@ -2972,7 +3148,7 @@
       "Nama_Perusahaan": "Roda Vivatex Tbk",
       "Sektor": "",
       "Papan_Pencatatan": "",
-      "Saham_Beredar": 268800000,
+      "Saham_Beredar": 5376000000,
       "Tanggal_Pencatatan": "1990-05-14T00:00:00"
     },
     "RELI": {
@@ -3021,7 +3197,7 @@
       "Sektor": "",
       "Papan_Pencatatan": "",
       "Saham_Beredar": 6186488888,
-      "Tanggal_Pencatatan": "2010-06-28T00:00:00"
+      "Tanggal_Pencatatan": "2013-06-12T00:00:00"
     },
     "RUIS": {
       "Kode": "RUIS",
@@ -3213,63 +3389,7 @@
       "Sektor": "",
       "Papan_Pencatatan": "",
       "Saham_Beredar": 6751540089,
-      "Tanggal_Pencatatan": "1991-07-08T00:00:00"
-    },
-    "SMMA": {
-      "Kode": "SMMA",
-      "Nama_Perusahaan": "Sinarmas Multiartha Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 6367664717,
-      "Tanggal_Pencatatan": "1995-07-05T00:00:00"
-    },
-    "SMMT": {
-      "Kode": "SMMT",
-      "Nama_Perusahaan": "Golden Eagle Energy Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 3425000000,
-      "Tanggal_Pencatatan": "1997-12-01T00:00:00"
-    },
-    "SMRA": {
-      "Kode": "SMRA",
-      "Nama_Perusahaan": "Summarecon Agung Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 16508568358,
-      "Tanggal_Pencatatan": "1990-05-07T00:00:00"
-    },
-    "SMRU": {
-      "Kode": "SMRU",
-      "Nama_Perusahaan": "SMR Utama Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 12499385782,
-      "Tanggal_Pencatatan": "2011-10-10T00:00:00"
-    },
-    "SMSM": {
-      "Kode": "SMSM",
-      "Nama_Perusahaan": "Selamat Sempurna Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 5758675440,
-      "Tanggal_Pencatatan": "1996-09-09T00:00:00"
-    },
-    "SOCI": {
-      "Kode": "SOCI",
-      "Nama_Perusahaan": "Soechi Lines Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 7059000000,
-      "Tanggal_Pencatatan": "2014-12-03T00:00:00"
-    },
-    "SONA": {
-      "Kode": "SONA",
-      "Nama_Perusahaan": "Sona Topas Tourism Industry Tb",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 662400000,
-      "Tanggal_Pencatatan": "1992-07-21T00:00:00"
+      "Tanggal_Pencatatan": "2017-06-21T00:00:00"
     },
     "SPMA": {
       "Kode": "SPMA",
@@ -3319,54 +3439,6 @@
       "Saham_Beredar": 4705249440,
       "Tanggal_Pencatatan": "1997-03-27T00:00:00"
     },
-    "SSMS": {
-      "Kode": "SSMS",
-      "Nama_Perusahaan": "Sawit Sumbermas Sarana Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 9525000000,
-      "Tanggal_Pencatatan": "2013-12-12T00:00:00"
-    },
-    "SSTM": {
-      "Kode": "SSTM",
-      "Nama_Perusahaan": "Sunson Textile Manufacture Tbk",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 1170909181,
-      "Tanggal_Pencatatan": "1997-08-20T00:00:00"
-    },
-    "STAR": {
-      "Kode": "STAR",
-      "Nama_Perusahaan": "Calculus Global Ventures Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 4800000602,
-      "Tanggal_Pencatatan": "2011-07-13T00:00:00"
-    },
-    "STTP": {
-      "Kode": "STTP",
-      "Nama_Perusahaan": "Siantar Top Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 1310000000,
-      "Tanggal_Pencatatan": "1996-12-16T00:00:00"
-    },
-    "SULI": {
-      "Kode": "SULI",
-      "Nama_Perusahaan": "SLJ Global Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 6320776836,
-      "Tanggal_Pencatatan": "1994-03-21T00:00:00"
-    },
-    "SUPR": {
-      "Kode": "SUPR",
-      "Nama_Perusahaan": "Solusi Tunas Pratama Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 1137579698,
-      "Tanggal_Pencatatan": "2011-10-11T00:00:00"
-    },
     "TALF": {
       "Kode": "TALF",
       "Nama_Perusahaan": "Tunas Alfin Tbk.",
@@ -3389,7 +3461,7 @@
       "Sektor": "",
       "Papan_Pencatatan": "",
       "Saham_Beredar": 10223647156,
-      "Tanggal_Pencatatan": "2012-11-02T00:00:00"
+      "Tanggal_Pencatatan": "2014-06-25T00:00:00"
     },
     "TBIG": {
       "Kode": "TBIG",
@@ -3397,7 +3469,7 @@
       "Sektor": "",
       "Papan_Pencatatan": "",
       "Saham_Beredar": 22656999445,
-      "Tanggal_Pencatatan": "2010-10-26T00:00:00"
+      "Tanggal_Pencatatan": "2013-12-13T00:00:00"
     },
     "TBLA": {
       "Kode": "TBLA",
@@ -3485,7 +3557,7 @@
       "Sektor": "",
       "Papan_Pencatatan": "",
       "Saham_Beredar": 99062216600,
-      "Tanggal_Pencatatan": "1995-11-14T00:00:00"
+      "Tanggal_Pencatatan": "2015-06-24T00:00:00"
     },
     "TMAS": {
       "Kode": "TMAS",
@@ -3501,7 +3573,7 @@
       "Sektor": "",
       "Papan_Pencatatan": "",
       "Saham_Beredar": 1058333250,
-      "Tanggal_Pencatatan": "1970-01-01T00:00:00"
+      "Tanggal_Pencatatan": "2001-01-08T00:00:00"
     },
     "TOBA": {
       "Kode": "TOBA",
@@ -3701,7 +3773,7 @@
       "Sektor": "",
       "Papan_Pencatatan": "",
       "Saham_Beredar": 3481481480,
-      "Tanggal_Pencatatan": "2004-12-13T00:00:00"
+      "Tanggal_Pencatatan": "2014-06-26T00:00:00"
     },
     "WSKT": {
       "Kode": "WSKT",
@@ -3709,7 +3781,7 @@
       "Sektor": "",
       "Papan_Pencatatan": "",
       "Saham_Beredar": 28806807016,
-      "Tanggal_Pencatatan": "2012-12-19T00:00:00"
+      "Tanggal_Pencatatan": "2014-11-19T00:00:00"
     },
     "WTON": {
       "Kode": "WTON",
@@ -3877,7 +3949,7 @@
       "Sektor": "",
       "Papan_Pencatatan": "",
       "Saham_Beredar": 45667877639,
-      "Tanggal_Pencatatan": "2018-05-09T00:00:00"
+      "Tanggal_Pencatatan": "2016-11-17T00:00:00"
     },
     "PORT": {
       "Kode": "PORT",
@@ -3924,7 +3996,7 @@
       "Nama_Perusahaan": "Cahayasakti Investindo Sukses ",
       "Sektor": "",
       "Papan_Pencatatan": "",
-      "Saham_Beredar": 1829805267,
+      "Saham_Beredar": 1829805332,
       "Tanggal_Pencatatan": "2017-05-10T00:00:00"
     },
     "TGRA": {
@@ -4791,62 +4863,6 @@
       "Saham_Beredar": 10546185701,
       "Tanggal_Pencatatan": "2019-07-09T00:00:00"
     },
-    "INOV": {
-      "Kode": "INOV",
-      "Nama_Perusahaan": "Inocycle Technology Group Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 1808221900,
-      "Tanggal_Pencatatan": "2019-07-10T00:00:00"
-    },
-    "ARKA": {
-      "Kode": "ARKA",
-      "Nama_Perusahaan": "Arkha Jayanti Persada Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 2000000000,
-      "Tanggal_Pencatatan": "2019-07-10T00:00:00"
-    },
-    "SMKL": {
-      "Kode": "SMKL",
-      "Nama_Perusahaan": "Satyamitra Kemas Lestari Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 3418085290,
-      "Tanggal_Pencatatan": "2019-07-11T00:00:00"
-    },
-    "HDIT": {
-      "Kode": "HDIT",
-      "Nama_Perusahaan": "Hensel Davest Indonesia Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 1524680000,
-      "Tanggal_Pencatatan": "2019-07-12T00:00:00"
-    },
-    "KEEN": {
-      "Kode": "KEEN",
-      "Nama_Perusahaan": "Kencana Energi Lestari Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 3666312500,
-      "Tanggal_Pencatatan": "2019-09-02T00:00:00"
-    },
-    "BAPI": {
-      "Kode": "BAPI",
-      "Nama_Perusahaan": "Bhakti Agung Propertindo Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 5591980103,
-      "Tanggal_Pencatatan": "2019-09-16T00:00:00"
-    },
-    "TFAS": {
-      "Kode": "TFAS",
-      "Nama_Perusahaan": "Telefast Indonesia Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 1666666500,
-      "Tanggal_Pencatatan": "2019-09-17T00:00:00"
-    },
     "GGRP": {
       "Kode": "GGRP",
       "Nama_Perusahaan": "Gunung Raja Paksi Tbk.",
@@ -4990,70 +5006,6 @@
       "Papan_Pencatatan": "",
       "Saham_Beredar": 13755600000,
       "Tanggal_Pencatatan": "2019-12-18T00:00:00"
-    },
-    "UCID": {
-      "Kode": "UCID",
-      "Nama_Perusahaan": "Uni-Charm Indonesia Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 4156572300,
-      "Tanggal_Pencatatan": "2019-12-20T00:00:00"
-    },
-    "GLVA": {
-      "Kode": "GLVA",
-      "Nama_Perusahaan": "Galva Technologies Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 1500000000,
-      "Tanggal_Pencatatan": "2019-12-23T00:00:00"
-    },
-    "PGJO": {
-      "Kode": "PGJO",
-      "Nama_Perusahaan": "Bahtera Bumi Raya Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 795859095,
-      "Tanggal_Pencatatan": "2020-01-08T00:00:00"
-    },
-    "AMAR": {
-      "Kode": "AMAR",
-      "Nama_Perusahaan": "Bank Amar Indonesia Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 18197283760,
-      "Tanggal_Pencatatan": "2020-01-09T00:00:00"
-    },
-    "CSRA": {
-      "Kode": "CSRA",
-      "Nama_Perusahaan": "Cisadane Sawit Raya Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 2050000000,
-      "Tanggal_Pencatatan": "2020-01-09T00:00:00"
-    },
-    "INDO": {
-      "Kode": "INDO",
-      "Nama_Perusahaan": "Royalindo Investa Wijaya Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 4480741638,
-      "Tanggal_Pencatatan": "2020-01-13T00:00:00"
-    },
-    "AMOR": {
-      "Kode": "AMOR",
-      "Nama_Perusahaan": "Ashmore Asset Management Indon",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 2222222400,
-      "Tanggal_Pencatatan": "2020-01-14T00:00:00"
-    },
-    "TRIN": {
-      "Kode": "TRIN",
-      "Nama_Perusahaan": "Perintis Triniti Properti Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 4551457789,
-      "Tanggal_Pencatatan": "2020-01-15T00:00:00"
     },
     "DMND": {
       "Kode": "DMND",
@@ -5260,7 +5212,7 @@
       "Nama_Perusahaan": "Prima Globalindo Logistik Tbk.",
       "Sektor": "",
       "Papan_Pencatatan": "",
-      "Saham_Beredar": 771178020,
+      "Saham_Beredar": 1285295154,
       "Tanggal_Pencatatan": "2020-07-20T00:00:00"
     },
     "SGER": {
@@ -5407,14 +5359,6 @@
       "Saham_Beredar": 12941176500,
       "Tanggal_Pencatatan": "2021-02-02T00:00:00"
     },
-    "EDGE": {
-      "Kode": "EDGE",
-      "Nama_Perusahaan": "Indointernet Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 2020250000,
-      "Tanggal_Pencatatan": "2021-02-08T00:00:00"
-    },
     "UNIQ": {
       "Kode": "UNIQ",
       "Nama_Perusahaan": "Ulima Nitra Tbk.",
@@ -5508,7 +5452,7 @@
       "Nama_Perusahaan": "NexAI Digital Infrastruktur Tb",
       "Sektor": "",
       "Papan_Pencatatan": "",
-      "Saham_Beredar": 2089580980,
+      "Saham_Beredar": 2162463821,
       "Tanggal_Pencatatan": "2021-06-08T00:00:00"
     },
     "TRUE": {
@@ -5534,62 +5478,6 @@
       "Papan_Pencatatan": "",
       "Saham_Beredar": 25235000000,
       "Tanggal_Pencatatan": "2021-06-28T00:00:00"
-    },
-    "IPAC": {
-      "Kode": "IPAC",
-      "Nama_Perusahaan": "Era Graharealty Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 949868500,
-      "Tanggal_Pencatatan": "2021-06-30T00:00:00"
-    },
-    "MASB": {
-      "Kode": "MASB",
-      "Nama_Perusahaan": "Bank Multiarta Sentosa Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 1387737233,
-      "Tanggal_Pencatatan": "2021-06-30T00:00:00"
-    },
-    "BMHS": {
-      "Kode": "BMHS",
-      "Nama_Perusahaan": "Bundamedik Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 8603416176,
-      "Tanggal_Pencatatan": "2021-07-06T00:00:00"
-    },
-    "FLMC": {
-      "Kode": "FLMC",
-      "Nama_Perusahaan": "Falmaco Nonwoven Industri Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 781250000,
-      "Tanggal_Pencatatan": "2021-07-08T00:00:00"
-    },
-    "NICL": {
-      "Kode": "NICL",
-      "Nama_Perusahaan": "PAM Mineral Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 10635644907,
-      "Tanggal_Pencatatan": "2021-07-09T00:00:00"
-    },
-    "UVCR": {
-      "Kode": "UVCR",
-      "Nama_Perusahaan": "Trimegah Karya Pratama Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 2000144838,
-      "Tanggal_Pencatatan": "2021-07-27T00:00:00"
-    },
-    "BUKA": {
-      "Kode": "BUKA",
-      "Nama_Perusahaan": "Bukalapak.com Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 103167090767,
-      "Tanggal_Pencatatan": "2021-08-06T00:00:00"
     },
     "HAIS": {
       "Kode": "HAIS",
@@ -5989,7 +5877,7 @@
       "Sektor": "",
       "Papan_Pencatatan": "",
       "Saham_Beredar": 1700014594,
-      "Tanggal_Pencatatan": "2022-07-08T00:00:00"
+      "Tanggal_Pencatatan": "2026-05-12T00:00:00"
     },
     "DEWI": {
       "Kode": "DEWI",
@@ -6236,7 +6124,7 @@
       "Nama_Perusahaan": "Isra Presisi Indonesia Tbk.",
       "Sektor": "",
       "Papan_Pencatatan": "",
-      "Saham_Beredar": 4020383879,
+      "Saham_Beredar": 4020383954,
       "Tanggal_Pencatatan": "2022-12-09T00:00:00"
     },
     "VTNY": {
@@ -6356,7 +6244,7 @@
       "Nama_Perusahaan": "Abadi Nusantara Hijau Investam",
       "Sektor": "",
       "Papan_Pencatatan": "",
-      "Saham_Beredar": 34142088471,
+      "Saham_Beredar": 34143474411,
       "Tanggal_Pencatatan": "2023-02-08T00:00:00"
     },
     "VAST": {
@@ -6374,62 +6262,6 @@
       "Papan_Pencatatan": "",
       "Saham_Beredar": 806000000,
       "Tanggal_Pencatatan": "2023-02-08T00:00:00"
-    },
-    "HALO": {
-      "Kode": "HALO",
-      "Nama_Perusahaan": "Haloni Jane Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 6078729117,
-      "Tanggal_Pencatatan": "2023-02-08T00:00:00"
-    },
-    "KING": {
-      "Kode": "KING",
-      "Nama_Perusahaan": "Hoffmen Cleanindo Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 2602852170,
-      "Tanggal_Pencatatan": "2023-02-16T00:00:00"
-    },
-    "PGEO": {
-      "Kode": "PGEO",
-      "Nama_Perusahaan": "Pertamina Geothermal Energy Tb",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 41954253581,
-      "Tanggal_Pencatatan": "2023-02-24T00:00:00"
-    },
-    "FUTR": {
-      "Kode": "FUTR",
-      "Nama_Perusahaan": "Futura Energi Global Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 6635551959,
-      "Tanggal_Pencatatan": "2023-02-27T00:00:00"
-    },
-    "HILL": {
-      "Kode": "HILL",
-      "Nama_Perusahaan": "Hillcon Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 14741500000,
-      "Tanggal_Pencatatan": "2023-03-01T00:00:00"
-    },
-    "BDKR": {
-      "Kode": "BDKR",
-      "Nama_Perusahaan": "Berdikari Pondasi Perkasa Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 4725101522,
-      "Tanggal_Pencatatan": "2023-03-03T00:00:00"
-    },
-    "PTMP": {
-      "Kode": "PTMP",
-      "Nama_Perusahaan": "Mitra Pack Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 3169200000,
-      "Tanggal_Pencatatan": "2023-03-06T00:00:00"
     },
     "SAGE": {
       "Kode": "SAGE",
@@ -6583,68 +6415,12 @@
       "Saham_Beredar": 9610099981,
       "Tanggal_Pencatatan": "2023-06-12T00:00:00"
     },
-    "VKTR": {
-      "Kode": "VKTR",
-      "Nama_Perusahaan": "VKTR Teknologi Mobilitas Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 58750000000,
-      "Tanggal_Pencatatan": "2023-06-19T00:00:00"
-    },
-    "RELF": {
-      "Kode": "RELF",
-      "Nama_Perusahaan": "Graha Mitra Asia Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 5727832195,
-      "Tanggal_Pencatatan": "2023-06-22T00:00:00"
-    },
-    "AMMN": {
-      "Kode": "AMMN",
-      "Nama_Perusahaan": "Amman Mineral Internasional Tb",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 72518217656,
-      "Tanggal_Pencatatan": "2023-07-07T00:00:00"
-    },
-    "CRSN": {
-      "Kode": "CRSN",
-      "Nama_Perusahaan": "Carsurin Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 2892000000,
-      "Tanggal_Pencatatan": "2023-07-10T00:00:00"
-    },
-    "GRPM": {
-      "Kode": "GRPM",
-      "Nama_Perusahaan": "Graha Prima Mentari Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 1571666469,
-      "Tanggal_Pencatatan": "2023-07-10T00:00:00"
-    },
-    "WIDI": {
-      "Kode": "WIDI",
-      "Nama_Perusahaan": "Widiant Jaya Krenindo Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 1600031683,
-      "Tanggal_Pencatatan": "2023-07-10T00:00:00"
-    },
-    "TGUK": {
-      "Kode": "TGUK",
-      "Nama_Perusahaan": "Platinum Wahab Nusantara Tbk.",
-      "Sektor": "",
-      "Papan_Pencatatan": "",
-      "Saham_Beredar": 3571451815,
-      "Tanggal_Pencatatan": "2023-07-10T00:00:00"
-    },
     "INET": {
       "Kode": "INET",
       "Nama_Perusahaan": "Sinergi Inti Andalan Prima Tbk",
       "Sektor": "",
       "Papan_Pencatatan": "",
-      "Saham_Beredar": 22378499865,
+      "Saham_Beredar": 22378502775,
       "Tanggal_Pencatatan": "2023-07-24T00:00:00"
     },
     "MAHA": {
@@ -7445,7 +7221,7 @@
       "Sektor": "",
       "Papan_Pencatatan": "",
       "Saham_Beredar": 86511545092,
-      "Tanggal_Pencatatan": "2008-05-26T00:00:00"
+      "Tanggal_Pencatatan": "2016-12-23T00:00:00"
     },
     "TPMA": {
       "Kode": "TPMA",
@@ -7508,7 +7284,7 @@
       "Nama_Perusahaan": "Manggung Polahraya Tbk.",
       "Sektor": "",
       "Papan_Pencatatan": "",
-      "Saham_Beredar": 3812608835,
+      "Saham_Beredar": 3812611627,
       "Tanggal_Pencatatan": "2024-01-11T00:00:00"
     },
     "WIFI": {
@@ -7558,7 +7334,1104 @@
       "Papan_Pencatatan": "",
       "Saham_Beredar": 2898261693,
       "Tanggal_Pencatatan": "2021-02-01T00:00:00"
+    },
+    "VKTR": {
+      "Kode": "VKTR",
+      "Nama_Perusahaan": "VKTR Teknologi Mobilitas Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 58750000000,
+      "Tanggal_Pencatatan": "2023-06-19T00:00:00"
+    },
+    "RELF": {
+      "Kode": "RELF",
+      "Nama_Perusahaan": "Graha Mitra Asia Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 5727832195,
+      "Tanggal_Pencatatan": "2023-06-22T00:00:00"
+    },
+    "AMMN": {
+      "Kode": "AMMN",
+      "Nama_Perusahaan": "Amman Mineral Internasional Tb",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 72518217656,
+      "Tanggal_Pencatatan": "2023-07-07T00:00:00"
+    },
+    "CRSN": {
+      "Kode": "CRSN",
+      "Nama_Perusahaan": "Carsurin Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 2892000000,
+      "Tanggal_Pencatatan": "2023-07-10T00:00:00"
+    },
+    "GRPM": {
+      "Kode": "GRPM",
+      "Nama_Perusahaan": "Graha Prima Mentari Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 1571666469,
+      "Tanggal_Pencatatan": "2023-07-10T00:00:00"
+    },
+    "WIDI": {
+      "Kode": "WIDI",
+      "Nama_Perusahaan": "Widiant Jaya Krenindo Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 1600031683,
+      "Tanggal_Pencatatan": "2023-07-10T00:00:00"
+    },
+    "TGUK": {
+      "Kode": "TGUK",
+      "Nama_Perusahaan": "Platinum Wahab Nusantara Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 3571451815,
+      "Tanggal_Pencatatan": "2023-07-10T00:00:00"
+    },
+    "HALO": {
+      "Kode": "HALO",
+      "Nama_Perusahaan": "Haloni Jane Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 6078729117,
+      "Tanggal_Pencatatan": "2023-02-08T00:00:00"
+    },
+    "KING": {
+      "Kode": "KING",
+      "Nama_Perusahaan": "Hoffmen Cleanindo Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 2602852170,
+      "Tanggal_Pencatatan": "2023-02-16T00:00:00"
+    },
+    "PGEO": {
+      "Kode": "PGEO",
+      "Nama_Perusahaan": "Pertamina Geothermal Energy Tb",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 41954253581,
+      "Tanggal_Pencatatan": "2023-02-24T00:00:00"
+    },
+    "FUTR": {
+      "Kode": "FUTR",
+      "Nama_Perusahaan": "Futura Energi Global Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 6635551959,
+      "Tanggal_Pencatatan": "2023-02-27T00:00:00"
+    },
+    "HILL": {
+      "Kode": "HILL",
+      "Nama_Perusahaan": "Hillcon Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 14741500000,
+      "Tanggal_Pencatatan": "2023-03-01T00:00:00"
+    },
+    "BDKR": {
+      "Kode": "BDKR",
+      "Nama_Perusahaan": "Berdikari Pondasi Perkasa Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 4725101522,
+      "Tanggal_Pencatatan": "2023-03-03T00:00:00"
+    },
+    "PTMP": {
+      "Kode": "PTMP",
+      "Nama_Perusahaan": "Mitra Pack Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 3169200000,
+      "Tanggal_Pencatatan": "2023-03-06T00:00:00"
+    },
+    "SSMS": {
+      "Kode": "SSMS",
+      "Nama_Perusahaan": "Sawit Sumbermas Sarana Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 9525000000,
+      "Tanggal_Pencatatan": "2013-12-12T00:00:00"
+    },
+    "SSTM": {
+      "Kode": "SSTM",
+      "Nama_Perusahaan": "Sunson Textile Manufacture Tbk",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 1170909181,
+      "Tanggal_Pencatatan": "1997-08-20T00:00:00"
+    },
+    "STAR": {
+      "Kode": "STAR",
+      "Nama_Perusahaan": "Calculus Global Ventures Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 4800000602,
+      "Tanggal_Pencatatan": "2011-07-13T00:00:00"
+    },
+    "STTP": {
+      "Kode": "STTP",
+      "Nama_Perusahaan": "Siantar Top Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 1310000000,
+      "Tanggal_Pencatatan": "1996-12-16T00:00:00"
+    },
+    "SULI": {
+      "Kode": "SULI",
+      "Nama_Perusahaan": "SLJ Global Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 6320776836,
+      "Tanggal_Pencatatan": "1994-03-21T00:00:00"
+    },
+    "SUPR": {
+      "Kode": "SUPR",
+      "Nama_Perusahaan": "Solusi Tunas Pratama Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 1137579698,
+      "Tanggal_Pencatatan": "2011-10-11T00:00:00"
+    },
+    "HOTL": {
+      "Kode": "HOTL",
+      "Nama_Perusahaan": "Saraswati Griya Lestari Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 3550001452,
+      "Tanggal_Pencatatan": "2013-01-10T00:00:00"
+    },
+    "HRUM": {
+      "Kode": "HRUM",
+      "Nama_Perusahaan": "Harum Energy Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 13518100000,
+      "Tanggal_Pencatatan": "2010-10-06T00:00:00"
+    },
+    "IATA": {
+      "Kode": "IATA",
+      "Nama_Perusahaan": "Karya Pacific Energy Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 31275829981,
+      "Tanggal_Pencatatan": "2006-09-13T00:00:00"
+    },
+    "IBFN": {
+      "Kode": "IBFN",
+      "Nama_Perusahaan": "Intan Baru Prana Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 1517332349,
+      "Tanggal_Pencatatan": "2014-12-22T00:00:00"
+    },
+    "IBST": {
+      "Kode": "IBST",
+      "Nama_Perusahaan": "Inti Bangun Sejahtera Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 1350904927,
+      "Tanggal_Pencatatan": "2012-08-31T00:00:00"
+    },
+    "ICBP": {
+      "Kode": "ICBP",
+      "Nama_Perusahaan": "Indofood CBP Sukses Makmur Tbk",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 11661908000,
+      "Tanggal_Pencatatan": "2010-10-07T00:00:00"
+    },
+    "ICON": {
+      "Kode": "ICON",
+      "Nama_Perusahaan": "Island Concepts Indonesia Tbk.",
+      "Sektor": "",
+      "Papan_Pencatatan": "",
+      "Saham_Beredar": 1089750000,
+      "Tanggal_Pencatatan": "2005-07-08T00:00:00"
     }
   },
-  "brokers": []
+  "brokers": [
+    {
+      "No": 1,
+      "IDBrokerSummary": 968055,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "AD",
+      "FirmName": "Sukadana Prima Sekuritas",
+      "Volume": 9205900,
+      "Value": 177940500,
+      "Frequency": 43
+    },
+    {
+      "No": 2,
+      "IDBrokerSummary": 968056,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "AF",
+      "FirmName": "Harita Kencana Sekuritas",
+      "Volume": 2725500,
+      "Value": 1534609000,
+      "Frequency": 201
+    },
+    {
+      "No": 3,
+      "IDBrokerSummary": 968057,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "AG",
+      "FirmName": "Kiwoom Sekuritas Indonesia",
+      "Volume": 258077100,
+      "Value": 107847208200,
+      "Frequency": 10533
+    },
+    {
+      "No": 4,
+      "IDBrokerSummary": 968058,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "AH",
+      "FirmName": "Shinhan Sekuritas Indonesia",
+      "Volume": 2621400,
+      "Value": 204589300,
+      "Frequency": 95
+    },
+    {
+      "No": 5,
+      "IDBrokerSummary": 968059,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "AI",
+      "FirmName": "Kay Hian Sekuritas",
+      "Volume": 286357800,
+      "Value": 128103744500,
+      "Frequency": 8315
+    },
+    {
+      "No": 6,
+      "IDBrokerSummary": 968060,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "AK",
+      "FirmName": "UBS Sekuritas Indonesia",
+      "Volume": 2938120054,
+      "Value": 1853903402710,
+      "Frequency": 183729
+    },
+    {
+      "No": 7,
+      "IDBrokerSummary": 968061,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "AO",
+      "FirmName": "ERDIKHA ELIT SEKURITAS",
+      "Volume": 231779300,
+      "Value": 46396392400,
+      "Frequency": 6509
+    },
+    {
+      "No": 8,
+      "IDBrokerSummary": 968062,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "AP",
+      "FirmName": "Pacific Sekuritas Indonesia",
+      "Volume": 66119100,
+      "Value": 30791942588,
+      "Frequency": 14
+    },
+    {
+      "No": 9,
+      "IDBrokerSummary": 968063,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "AR",
+      "FirmName": "Binaartha Sekuritas",
+      "Volume": 154298900,
+      "Value": 18925072000,
+      "Frequency": 808
+    },
+    {
+      "No": 10,
+      "IDBrokerSummary": 968064,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "AT",
+      "FirmName": "Phintraco Sekuritas",
+      "Volume": 178988500,
+      "Value": 44264742300,
+      "Frequency": 9914
+    },
+    {
+      "No": 11,
+      "IDBrokerSummary": 968065,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "AZ",
+      "FirmName": "Sucor Sekuritas",
+      "Volume": 872788700,
+      "Value": 329057378800,
+      "Frequency": 28511
+    },
+    {
+      "No": 12,
+      "IDBrokerSummary": 968066,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "BB",
+      "FirmName": "Verdhana Sekuritas Indonesia",
+      "Volume": 146349840,
+      "Value": 175609401796,
+      "Frequency": 22960
+    },
+    {
+      "No": 13,
+      "IDBrokerSummary": 968067,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "BF",
+      "FirmName": "Inti Fikasa Sekuritas",
+      "Volume": 948000,
+      "Value": 613447000,
+      "Frequency": 91
+    },
+    {
+      "No": 14,
+      "IDBrokerSummary": 968068,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "BK",
+      "FirmName": "J.P. Morgan Sekuritas Indonesia",
+      "Volume": 782181908,
+      "Value": 1023753062540,
+      "Frequency": 69792
+    },
+    {
+      "No": 15,
+      "IDBrokerSummary": 968069,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "BQ",
+      "FirmName": "Korea Investment and Sekuritas Indonesia",
+      "Volume": 893319100,
+      "Value": 207973125300,
+      "Frequency": 48078
+    },
+    {
+      "No": 16,
+      "IDBrokerSummary": 968070,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "BR",
+      "FirmName": "Trust Sekuritas",
+      "Volume": 211118500,
+      "Value": 71735463300,
+      "Frequency": 7427
+    },
+    {
+      "No": 17,
+      "IDBrokerSummary": 968071,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "BS",
+      "FirmName": "Equity Sekuritas Indonesia",
+      "Volume": 12099400,
+      "Value": 8411656100,
+      "Frequency": 374
+    },
+    {
+      "No": 18,
+      "IDBrokerSummary": 968072,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "CC",
+      "FirmName": "MANDIRI SEKURITAS",
+      "Volume": 5612275526,
+      "Value": 3001425610180,
+      "Frequency": 279396
+    },
+    {
+      "No": 19,
+      "IDBrokerSummary": 968073,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "CD",
+      "FirmName": "Mega Capital Sekuritas",
+      "Volume": 118179520,
+      "Value": 49111905200,
+      "Frequency": 2039
+    },
+    {
+      "No": 20,
+      "IDBrokerSummary": 968074,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "CP",
+      "FirmName": "KB Valbury Sekuritas",
+      "Volume": 2209183800,
+      "Value": 577255138700,
+      "Frequency": 80611
+    },
+    {
+      "No": 21,
+      "IDBrokerSummary": 968075,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "DD",
+      "FirmName": "Makindo Sekuritas",
+      "Volume": 422900,
+      "Value": 618646500,
+      "Frequency": 47
+    },
+    {
+      "No": 22,
+      "IDBrokerSummary": 968076,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "DH",
+      "FirmName": "SINARMAS SEKURITAS",
+      "Volume": 1082474250,
+      "Value": 324627176092,
+      "Frequency": 12057
+    },
+    {
+      "No": 23,
+      "IDBrokerSummary": 968077,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "DP",
+      "FirmName": "DBS Vickers Sekuritas Indonesia",
+      "Volume": 104516200,
+      "Value": 25614700800,
+      "Frequency": 2830
+    },
+    {
+      "No": 24,
+      "IDBrokerSummary": 968078,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "DR",
+      "FirmName": "RHB Sekuritas Indonesia",
+      "Volume": 354882600,
+      "Value": 162181746900,
+      "Frequency": 21898
+    },
+    {
+      "No": 25,
+      "IDBrokerSummary": 968079,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "DU",
+      "FirmName": "KAF Sekuritas Indonesia",
+      "Volume": 85611700,
+      "Value": 11375859800,
+      "Frequency": 1881
+    },
+    {
+      "No": 26,
+      "IDBrokerSummary": 968080,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "DX",
+      "FirmName": "Bahana Sekuritas",
+      "Volume": 136209800,
+      "Value": 199119333500,
+      "Frequency": 13028
+    },
+    {
+      "No": 27,
+      "IDBrokerSummary": 968081,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "EL",
+      "FirmName": "Evergreen Sekuritas Indonesia",
+      "Volume": 25843500,
+      "Value": 16879401100,
+      "Frequency": 790
+    },
+    {
+      "No": 28,
+      "IDBrokerSummary": 968082,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "EP",
+      "FirmName": "MNC Sekuritas",
+      "Volume": 245334028,
+      "Value": 95869987100,
+      "Frequency": 14458
+    },
+    {
+      "No": 29,
+      "IDBrokerSummary": 968083,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "ES",
+      "FirmName": "EKOKAPITAL SEKURITAS",
+      "Volume": 23280000,
+      "Value": 13683995800,
+      "Frequency": 655
+    },
+    {
+      "No": 30,
+      "IDBrokerSummary": 968084,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "FO",
+      "FirmName": "Forte Global Sekuritas",
+      "Volume": 33500,
+      "Value": 5242500,
+      "Frequency": 4
+    },
+    {
+      "No": 31,
+      "IDBrokerSummary": 968085,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "FS",
+      "FirmName": "Yuanta Sekuritas Indonesia",
+      "Volume": 42258900,
+      "Value": 13685613400,
+      "Frequency": 2148
+    },
+    {
+      "No": 32,
+      "IDBrokerSummary": 968086,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "FZ",
+      "FirmName": "Waterfront Sekuritas Indonesia",
+      "Volume": 187224700,
+      "Value": 34321871600,
+      "Frequency": 3991
+    },
+    {
+      "No": 33,
+      "IDBrokerSummary": 968087,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "GA",
+      "FirmName": "BNC Sekuritas Indonesia",
+      "Volume": 26760000,
+      "Value": 8942276400,
+      "Frequency": 843
+    },
+    {
+      "No": 34,
+      "IDBrokerSummary": 968088,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "GI",
+      "FirmName": "Webull Sekuritas Indonesia",
+      "Volume": 304200,
+      "Value": 74300300,
+      "Frequency": 61
+    },
+    {
+      "No": 35,
+      "IDBrokerSummary": 968089,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "GR",
+      "FirmName": "PANIN SEKURITAS Tbk.",
+      "Volume": 550390100,
+      "Value": 191490235900,
+      "Frequency": 24587
+    },
+    {
+      "No": 36,
+      "IDBrokerSummary": 968090,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "HD",
+      "FirmName": "KGI Sekuritas Indonesia",
+      "Volume": 882973000,
+      "Value": 294794794800,
+      "Frequency": 35589
+    },
+    {
+      "No": 37,
+      "IDBrokerSummary": 968091,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "HP",
+      "FirmName": "Henan Putihrai Sekuritas",
+      "Volume": 184819300,
+      "Value": 48981357800,
+      "Frequency": 5499
+    },
+    {
+      "No": 38,
+      "IDBrokerSummary": 968092,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "IC",
+      "FirmName": "Integrity Capital Sekuritas",
+      "Volume": 11626400,
+      "Value": 6902907000,
+      "Frequency": 585
+    },
+    {
+      "No": 39,
+      "IDBrokerSummary": 968093,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "ID",
+      "FirmName": "Anugerah Sekuritas Indonesia",
+      "Volume": 28133900,
+      "Value": 5528506400,
+      "Frequency": 773
+    },
+    {
+      "No": 40,
+      "IDBrokerSummary": 968094,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "IF",
+      "FirmName": "SAMUEL SEKURITAS INDONESIA",
+      "Volume": 328523700,
+      "Value": 84380482200,
+      "Frequency": 5081
+    },
+    {
+      "No": 41,
+      "IDBrokerSummary": 968095,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "IH",
+      "FirmName": "Indo Harvest Sekuritas",
+      "Volume": 55427800,
+      "Value": 25054998100,
+      "Frequency": 2309
+    },
+    {
+      "No": 42,
+      "IDBrokerSummary": 968096,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "II",
+      "FirmName": "Danatama Makmur Sekuritas",
+      "Volume": 1170213000,
+      "Value": 100237732500,
+      "Frequency": 899
+    },
+    {
+      "No": 43,
+      "IDBrokerSummary": 968097,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "IN",
+      "FirmName": "INVESTINDO NUSANTARA SEKURITA",
+      "Volume": 135977900,
+      "Value": 35271106700,
+      "Frequency": 2981
+    },
+    {
+      "No": 44,
+      "IDBrokerSummary": 968098,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "IT",
+      "FirmName": "INTI TELADAN SEKURITAS",
+      "Volume": 2597300,
+      "Value": 4336089500,
+      "Frequency": 173
+    },
+    {
+      "No": 45,
+      "IDBrokerSummary": 968099,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "IU",
+      "FirmName": "Indo Capital Sekuritas",
+      "Volume": 148838900,
+      "Value": 17251580200,
+      "Frequency": 2753
+    },
+    {
+      "No": 46,
+      "IDBrokerSummary": 968101,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "KI",
+      "FirmName": "Ciptadana Sekuritas Asia",
+      "Volume": 722222900,
+      "Value": 157252313400,
+      "Frequency": 8788
+    },
+    {
+      "No": 47,
+      "IDBrokerSummary": 968102,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "KK",
+      "FirmName": "Phillip Sekuritas Indonesia",
+      "Volume": 778214000,
+      "Value": 181430859900,
+      "Frequency": 40005
+    },
+    {
+      "No": 48,
+      "IDBrokerSummary": 968103,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "KZ",
+      "FirmName": "CLSA Sekuritas Indonesia",
+      "Volume": 746524000,
+      "Value": 544026270400,
+      "Frequency": 23509
+    },
+    {
+      "No": 49,
+      "IDBrokerSummary": 968104,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "LG",
+      "FirmName": "Trimegah Sekuritas Indonesia Tbk.",
+      "Volume": 645352724,
+      "Value": 253638425120,
+      "Frequency": 22225
+    },
+    {
+      "No": 50,
+      "IDBrokerSummary": 968105,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "LS",
+      "FirmName": "Reliance Sekuritas Indonesia Tbk.",
+      "Volume": 107305500,
+      "Value": 29866523200,
+      "Frequency": 3603
+    },
+    {
+      "No": 51,
+      "IDBrokerSummary": 968106,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "MG",
+      "FirmName": "Semesta Indovest Sekuritas",
+      "Volume": 2205530300,
+      "Value": 367299346500,
+      "Frequency": 48444
+    },
+    {
+      "No": 52,
+      "IDBrokerSummary": 968107,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "MI",
+      "FirmName": "Victoria Sekuritas Indonesia",
+      "Volume": 35842700,
+      "Value": 10293714800,
+      "Frequency": 992
+    },
+    {
+      "No": 53,
+      "IDBrokerSummary": 968108,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "MU",
+      "FirmName": "Minna Padi Investama Sekuritas",
+      "Volume": 126774300,
+      "Value": 7476201800,
+      "Frequency": 2061
+    },
+    {
+      "No": 54,
+      "IDBrokerSummary": 968109,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "NI",
+      "FirmName": "BNI Sekuritas",
+      "Volume": 1080232400,
+      "Value": 482588444000,
+      "Frequency": 59009
+    },
+    {
+      "No": 55,
+      "IDBrokerSummary": 968110,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "OD",
+      "FirmName": "BRI Danareksa Sekuritas",
+      "Volume": 863699800,
+      "Value": 470835244400,
+      "Frequency": 54045
+    },
+    {
+      "No": 56,
+      "IDBrokerSummary": 968111,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "OK",
+      "FirmName": "NET SEKURITAS",
+      "Volume": 2816500,
+      "Value": 2053076000,
+      "Frequency": 122
+    },
+    {
+      "No": 57,
+      "IDBrokerSummary": 968112,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "PC",
+      "FirmName": "FAC Sekuritas Indonesia",
+      "Volume": 58480800,
+      "Value": 18576772300,
+      "Frequency": 2881
+    },
+    {
+      "No": 58,
+      "IDBrokerSummary": 968113,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "PD",
+      "FirmName": "Indo Premier Sekuritas",
+      "Volume": 1216374200,
+      "Value": 546406845000,
+      "Frequency": 97220
+    },
+    {
+      "No": 59,
+      "IDBrokerSummary": 968114,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "PF",
+      "FirmName": "Danasakti Sekuritas Indonesia",
+      "Volume": 15428100,
+      "Value": 2293888200,
+      "Frequency": 208
+    },
+    {
+      "No": 60,
+      "IDBrokerSummary": 968115,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "PG",
+      "FirmName": "Panca Global Sekuritas",
+      "Volume": 43650200,
+      "Value": 7425160600,
+      "Frequency": 1253
+    },
+    {
+      "No": 61,
+      "IDBrokerSummary": 968116,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "PI",
+      "FirmName": "Magenta Kapital Sekuritas Indonesia",
+      "Volume": 45767000,
+      "Value": 1932884400,
+      "Frequency": 640
+    },
+    {
+      "No": 62,
+      "IDBrokerSummary": 968117,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "PO",
+      "FirmName": "Pilarmas Investindo Sekuritas",
+      "Volume": 39735200,
+      "Value": 21166238700,
+      "Frequency": 2435
+    },
+    {
+      "No": 63,
+      "IDBrokerSummary": 968118,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "PP",
+      "FirmName": "Aldiracita Sekuritas Indonesia",
+      "Volume": 553700,
+      "Value": 1250673900,
+      "Frequency": 29
+    },
+    {
+      "No": 64,
+      "IDBrokerSummary": 968119,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "QA",
+      "FirmName": "Tuntun Sekuritas Indonesia",
+      "Volume": 89072200,
+      "Value": 18130180700,
+      "Frequency": 4602
+    },
+    {
+      "No": 65,
+      "IDBrokerSummary": 968120,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "RB",
+      "FirmName": "Ina Sekuritas Indonesia",
+      "Volume": 17367500,
+      "Value": 24141738800,
+      "Frequency": 457
+    },
+    {
+      "No": 66,
+      "IDBrokerSummary": 968121,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "RF",
+      "FirmName": "Buana Capital Sekuritas",
+      "Volume": 51212000,
+      "Value": 19320785300,
+      "Frequency": 1229
+    },
+    {
+      "No": 67,
+      "IDBrokerSummary": 968122,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "RG",
+      "FirmName": "Profindo Sekuritas Indonesia",
+      "Volume": 10522900,
+      "Value": 3450682100,
+      "Frequency": 369
+    },
+    {
+      "No": 68,
+      "IDBrokerSummary": 968123,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "RO",
+      "FirmName": "Pluang Maju Sekuritas",
+      "Volume": 80505400,
+      "Value": 34692784900,
+      "Frequency": 6737
+    },
+    {
+      "No": 69,
+      "IDBrokerSummary": 968124,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "RS",
+      "FirmName": "Yulie Sekuritas Indonesia Tbk.",
+      "Volume": 4980400,
+      "Value": 2934125500,
+      "Frequency": 254
+    },
+    {
+      "No": 70,
+      "IDBrokerSummary": 968125,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "RX",
+      "FirmName": "Macquarie Sekuritas Indonesia",
+      "Volume": 106241494,
+      "Value": 288596495040,
+      "Frequency": 13312
+    },
+    {
+      "No": 71,
+      "IDBrokerSummary": 968126,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "SA",
+      "FirmName": "Elit Sukses Sekuritas",
+      "Volume": 33939000,
+      "Value": 4254318700,
+      "Frequency": 1016
+    },
+    {
+      "No": 72,
+      "IDBrokerSummary": 968127,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "SF",
+      "FirmName": "Surya Fajar Sekuritas",
+      "Volume": 63093100,
+      "Value": 7179169700,
+      "Frequency": 1305
+    },
+    {
+      "No": 73,
+      "IDBrokerSummary": 968128,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "SH",
+      "FirmName": "Artha Sekuritas Indonesia",
+      "Volume": 73318818,
+      "Value": 13134629530,
+      "Frequency": 2269
+    },
+    {
+      "No": 74,
+      "IDBrokerSummary": 968129,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "SQ",
+      "FirmName": "BCA Sekuritas",
+      "Volume": 1092292100,
+      "Value": 505806942900,
+      "Frequency": 46243
+    },
+    {
+      "No": 75,
+      "IDBrokerSummary": 968130,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "SS",
+      "FirmName": "Supra Sekuritas Indonesia",
+      "Volume": 7508500,
+      "Value": 3499015500,
+      "Frequency": 127
+    },
+    {
+      "No": 76,
+      "IDBrokerSummary": 968131,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "TF",
+      "FirmName": "Laba Sekuritas Indonesia",
+      "Volume": 6390500,
+      "Value": 2669155500,
+      "Frequency": 294
+    },
+    {
+      "No": 77,
+      "IDBrokerSummary": 968132,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "TP",
+      "FirmName": "OCBC Sekuritas Indonesia",
+      "Volume": 269924386,
+      "Value": 103608357536,
+      "Frequency": 8686
+    },
+    {
+      "No": 78,
+      "IDBrokerSummary": 968133,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "TS",
+      "FirmName": "Dwidana Sakti Sekuritas",
+      "Volume": 10176400,
+      "Value": 1729876500,
+      "Frequency": 238
+    },
+    {
+      "No": 79,
+      "IDBrokerSummary": 968134,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "XA",
+      "FirmName": "NH Korindo Sekuritas Indonesia",
+      "Volume": 478832400,
+      "Value": 171319159100,
+      "Frequency": 23368
+    },
+    {
+      "No": 80,
+      "IDBrokerSummary": 968135,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "XC",
+      "FirmName": "Ajaib Sekuritas Asia",
+      "Volume": 2034216200,
+      "Value": 737102018000,
+      "Frequency": 168649
+    },
+    {
+      "No": 81,
+      "IDBrokerSummary": 968136,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "XL",
+      "FirmName": "Stockbit Sekuritas Digital",
+      "Volume": 8922037722,
+      "Value": 2178956033700,
+      "Frequency": 768899
+    },
+    {
+      "No": 82,
+      "IDBrokerSummary": 968137,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "YB",
+      "FirmName": "Yakin Bertumbuh Sekuritas",
+      "Volume": 440436400,
+      "Value": 105492077800,
+      "Frequency": 20064
+    },
+    {
+      "No": 83,
+      "IDBrokerSummary": 968138,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "YJ",
+      "FirmName": "Lotus Andalan Sekuritas",
+      "Volume": 331056400,
+      "Value": 103587507900,
+      "Frequency": 10369
+    },
+    {
+      "No": 84,
+      "IDBrokerSummary": 968139,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "YO",
+      "FirmName": "Amantara Sekuritas Indonesia",
+      "Volume": 845208000,
+      "Value": 76051901000,
+      "Frequency": 67
+    },
+    {
+      "No": 85,
+      "IDBrokerSummary": 968140,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "YP",
+      "FirmName": "Mirae Asset Sekuritas Indonesia",
+      "Volume": 2782405300,
+      "Value": 844637477400,
+      "Frequency": 171805
+    },
+    {
+      "No": 86,
+      "IDBrokerSummary": 968141,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "YU",
+      "FirmName": "CGS International Sekuritas Indonesia",
+      "Volume": 1620927142,
+      "Value": 708868145964,
+      "Frequency": 46168
+    },
+    {
+      "No": 87,
+      "IDBrokerSummary": 968142,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "ZP",
+      "FirmName": "Maybank Sekuritas Indonesia",
+      "Volume": 1129269268,
+      "Value": 1403201615262,
+      "Frequency": 111148
+    },
+    {
+      "No": 88,
+      "IDBrokerSummary": 968143,
+      "Date": "2026-12-03T00:00:00",
+      "IDFirm": "ZR",
+      "FirmName": "Bumiputera Sekuritas",
+      "Volume": 23488300,
+      "Value": 14843529400,
+      "Frequency": 916
+    }
+  ]
 }
