@@ -1,10 +1,10 @@
 {
   "metadata": {
     "scraper_name": "IDX Native Browser API Scraper",
-    "timestamp": 1797760510,
-    "scrape_date": "2026-12-20T16:55:10.090792",
+    "timestamp": 1797807727,
+    "scrape_date": "2026-12-21T06:02:07.938398",
     "total_stocks": 946,
-    "total_brokers": 0
+    "total_brokers": 88
   },
   "stocks": {
     "AALI": {
@@ -15139,5 +15139,886 @@
       "Frekuensi": 0
     }
   },
-  "brokers": []
+  "brokers": [
+    {
+      "No": 1,
+      "IDBrokerSummary": 969034,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "AD",
+      "FirmName": "Sukadana Prima Sekuritas",
+      "Volume": 10050400,
+      "Value": 5329717600,
+      "Frequency": 329
+    },
+    {
+      "No": 2,
+      "IDBrokerSummary": 969035,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "AF",
+      "FirmName": "Harita Kencana Sekuritas",
+      "Volume": 4535200,
+      "Value": 5109352200,
+      "Frequency": 146
+    },
+    {
+      "No": 3,
+      "IDBrokerSummary": 969036,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "AG",
+      "FirmName": "Kiwoom Sekuritas Indonesia",
+      "Volume": 128990900,
+      "Value": 28026247500,
+      "Frequency": 4541
+    },
+    {
+      "No": 4,
+      "IDBrokerSummary": 969037,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "AH",
+      "FirmName": "Shinhan Sekuritas Indonesia",
+      "Volume": 1418800,
+      "Value": 1442450600,
+      "Frequency": 119
+    },
+    {
+      "No": 5,
+      "IDBrokerSummary": 969038,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "AI",
+      "FirmName": "Kay Hian Sekuritas",
+      "Volume": 182066200,
+      "Value": 64471062400,
+      "Frequency": 5098
+    },
+    {
+      "No": 6,
+      "IDBrokerSummary": 969039,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "AK",
+      "FirmName": "UBS Sekuritas Indonesia",
+      "Volume": 3438951942,
+      "Value": 2853949176512,
+      "Frequency": 179127
+    },
+    {
+      "No": 7,
+      "IDBrokerSummary": 969040,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "AO",
+      "FirmName": "ERDIKHA ELIT SEKURITAS",
+      "Volume": 131984300,
+      "Value": 40106237500,
+      "Frequency": 4492
+    },
+    {
+      "No": 8,
+      "IDBrokerSummary": 969041,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "AP",
+      "FirmName": "Pacific Sekuritas Indonesia",
+      "Volume": 390227690,
+      "Value": 76773764164,
+      "Frequency": 26
+    },
+    {
+      "No": 9,
+      "IDBrokerSummary": 969042,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "AR",
+      "FirmName": "Binaartha Sekuritas",
+      "Volume": 20960200,
+      "Value": 8245712200,
+      "Frequency": 751
+    },
+    {
+      "No": 10,
+      "IDBrokerSummary": 969043,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "AT",
+      "FirmName": "Phintraco Sekuritas",
+      "Volume": 96063600,
+      "Value": 26456757800,
+      "Frequency": 7499
+    },
+    {
+      "No": 11,
+      "IDBrokerSummary": 969044,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "AZ",
+      "FirmName": "Sucor Sekuritas",
+      "Volume": 669469000,
+      "Value": 358704496200,
+      "Frequency": 22608
+    },
+    {
+      "No": 12,
+      "IDBrokerSummary": 969045,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "BB",
+      "FirmName": "Verdhana Sekuritas Indonesia",
+      "Volume": 190591318,
+      "Value": 277820056240,
+      "Frequency": 18246
+    },
+    {
+      "No": 13,
+      "IDBrokerSummary": 969046,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "BF",
+      "FirmName": "Inti Fikasa Sekuritas",
+      "Volume": 177800,
+      "Value": 142852400,
+      "Frequency": 22
+    },
+    {
+      "No": 14,
+      "IDBrokerSummary": 969047,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "BK",
+      "FirmName": "J.P. Morgan Sekuritas Indonesia",
+      "Volume": 1467887608,
+      "Value": 1084758653014,
+      "Frequency": 42605
+    },
+    {
+      "No": 15,
+      "IDBrokerSummary": 969048,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "BQ",
+      "FirmName": "Korea Investment and Sekuritas Indonesia",
+      "Volume": 657879400,
+      "Value": 177673102400,
+      "Frequency": 37623
+    },
+    {
+      "No": 16,
+      "IDBrokerSummary": 969049,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "BR",
+      "FirmName": "Trust Sekuritas",
+      "Volume": 242024200,
+      "Value": 72063695600,
+      "Frequency": 4080
+    },
+    {
+      "No": 17,
+      "IDBrokerSummary": 969050,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "BS",
+      "FirmName": "Equity Sekuritas Indonesia",
+      "Volume": 4986900,
+      "Value": 1642348100,
+      "Frequency": 173
+    },
+    {
+      "No": 18,
+      "IDBrokerSummary": 969051,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "CC",
+      "FirmName": "MANDIRI SEKURITAS",
+      "Volume": 3238055088,
+      "Value": 2079194667640,
+      "Frequency": 185809
+    },
+    {
+      "No": 19,
+      "IDBrokerSummary": 969052,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "CD",
+      "FirmName": "Mega Capital Sekuritas",
+      "Volume": 148590862,
+      "Value": 55534245682,
+      "Frequency": 1545
+    },
+    {
+      "No": 20,
+      "IDBrokerSummary": 969053,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "CP",
+      "FirmName": "KB Valbury Sekuritas",
+      "Volume": 1349075100,
+      "Value": 356675528400,
+      "Frequency": 50030
+    },
+    {
+      "No": 21,
+      "IDBrokerSummary": 969054,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "DD",
+      "FirmName": "Makindo Sekuritas",
+      "Volume": 182300,
+      "Value": 124304800,
+      "Frequency": 29
+    },
+    {
+      "No": 22,
+      "IDBrokerSummary": 969055,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "DH",
+      "FirmName": "SINARMAS SEKURITAS",
+      "Volume": 171275524,
+      "Value": 306727409602,
+      "Frequency": 10793
+    },
+    {
+      "No": 23,
+      "IDBrokerSummary": 969056,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "DP",
+      "FirmName": "DBS Vickers Sekuritas Indonesia",
+      "Volume": 118530000,
+      "Value": 45013545000,
+      "Frequency": 1749
+    },
+    {
+      "No": 24,
+      "IDBrokerSummary": 969057,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "DR",
+      "FirmName": "RHB Sekuritas Indonesia",
+      "Volume": 282036530,
+      "Value": 95639320100,
+      "Frequency": 16579
+    },
+    {
+      "No": 25,
+      "IDBrokerSummary": 969058,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "DU",
+      "FirmName": "KAF Sekuritas Indonesia",
+      "Volume": 45802500,
+      "Value": 8998409000,
+      "Frequency": 1020
+    },
+    {
+      "No": 26,
+      "IDBrokerSummary": 969059,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "DX",
+      "FirmName": "Bahana Sekuritas",
+      "Volume": 54525000,
+      "Value": 75762197000,
+      "Frequency": 4091
+    },
+    {
+      "No": 27,
+      "IDBrokerSummary": 969060,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "EL",
+      "FirmName": "Evergreen Sekuritas Indonesia",
+      "Volume": 51265600,
+      "Value": 9264541400,
+      "Frequency": 547
+    },
+    {
+      "No": 28,
+      "IDBrokerSummary": 969061,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "EP",
+      "FirmName": "MNC Sekuritas",
+      "Volume": 246665900,
+      "Value": 55746439400,
+      "Frequency": 13297
+    },
+    {
+      "No": 29,
+      "IDBrokerSummary": 969062,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "ES",
+      "FirmName": "EKOKAPITAL SEKURITAS",
+      "Volume": 35170200,
+      "Value": 11597211400,
+      "Frequency": 1178
+    },
+    {
+      "No": 30,
+      "IDBrokerSummary": 969063,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "FO",
+      "FirmName": "Forte Global Sekuritas",
+      "Volume": 5000,
+      "Value": 3375000,
+      "Frequency": 1
+    },
+    {
+      "No": 31,
+      "IDBrokerSummary": 969064,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "FS",
+      "FirmName": "Yuanta Sekuritas Indonesia",
+      "Volume": 91868200,
+      "Value": 26402070600,
+      "Frequency": 2949
+    },
+    {
+      "No": 32,
+      "IDBrokerSummary": 969065,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "FZ",
+      "FirmName": "Waterfront Sekuritas Indonesia",
+      "Volume": 377963300,
+      "Value": 55384036300,
+      "Frequency": 4239
+    },
+    {
+      "No": 33,
+      "IDBrokerSummary": 969066,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "GA",
+      "FirmName": "BNC Sekuritas Indonesia",
+      "Volume": 4499800,
+      "Value": 1837605900,
+      "Frequency": 270
+    },
+    {
+      "No": 34,
+      "IDBrokerSummary": 969067,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "GI",
+      "FirmName": "Webull Sekuritas Indonesia",
+      "Volume": 3124800,
+      "Value": 390577000,
+      "Frequency": 45
+    },
+    {
+      "No": 35,
+      "IDBrokerSummary": 969068,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "GR",
+      "FirmName": "PANIN SEKURITAS Tbk.",
+      "Volume": 365219900,
+      "Value": 123524666500,
+      "Frequency": 14335
+    },
+    {
+      "No": 36,
+      "IDBrokerSummary": 969069,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "HD",
+      "FirmName": "KGI Sekuritas Indonesia",
+      "Volume": 763614200,
+      "Value": 236964552600,
+      "Frequency": 27542
+    },
+    {
+      "No": 37,
+      "IDBrokerSummary": 969070,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "HP",
+      "FirmName": "Henan Putihrai Sekuritas",
+      "Volume": 145678900,
+      "Value": 100781070400,
+      "Frequency": 8016
+    },
+    {
+      "No": 38,
+      "IDBrokerSummary": 969071,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "IC",
+      "FirmName": "Integrity Capital Sekuritas",
+      "Volume": 5340900,
+      "Value": 312995700,
+      "Frequency": 231
+    },
+    {
+      "No": 39,
+      "IDBrokerSummary": 969072,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "ID",
+      "FirmName": "Anugerah Sekuritas Indonesia",
+      "Volume": 22392800,
+      "Value": 7388542900,
+      "Frequency": 825
+    },
+    {
+      "No": 40,
+      "IDBrokerSummary": 969073,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "IF",
+      "FirmName": "SAMUEL SEKURITAS INDONESIA",
+      "Volume": 3019230500,
+      "Value": 1849201634700,
+      "Frequency": 3636
+    },
+    {
+      "No": 41,
+      "IDBrokerSummary": 969074,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "IH",
+      "FirmName": "Indo Harvest Sekuritas",
+      "Volume": 51692600,
+      "Value": 12791038900,
+      "Frequency": 2116
+    },
+    {
+      "No": 42,
+      "IDBrokerSummary": 969075,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "II",
+      "FirmName": "Danatama Makmur Sekuritas",
+      "Volume": 971178300,
+      "Value": 91218785400,
+      "Frequency": 358
+    },
+    {
+      "No": 43,
+      "IDBrokerSummary": 969076,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "IN",
+      "FirmName": "INVESTINDO NUSANTARA SEKURITA",
+      "Volume": 94900900,
+      "Value": 17932777300,
+      "Frequency": 2100
+    },
+    {
+      "No": 44,
+      "IDBrokerSummary": 969077,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "IT",
+      "FirmName": "INTI TELADAN SEKURITAS",
+      "Volume": 909900,
+      "Value": 1265211800,
+      "Frequency": 135
+    },
+    {
+      "No": 45,
+      "IDBrokerSummary": 969078,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "IU",
+      "FirmName": "Indo Capital Sekuritas",
+      "Volume": 103063800,
+      "Value": 19013268500,
+      "Frequency": 2906
+    },
+    {
+      "No": 46,
+      "IDBrokerSummary": 969080,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "KI",
+      "FirmName": "Ciptadana Sekuritas Asia",
+      "Volume": 593657400,
+      "Value": 79745948500,
+      "Frequency": 8250
+    },
+    {
+      "No": 47,
+      "IDBrokerSummary": 969081,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "KK",
+      "FirmName": "Phillip Sekuritas Indonesia",
+      "Volume": 663466500,
+      "Value": 160640189400,
+      "Frequency": 34779
+    },
+    {
+      "No": 48,
+      "IDBrokerSummary": 969082,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "KZ",
+      "FirmName": "CLSA Sekuritas Indonesia",
+      "Volume": 748967700,
+      "Value": 416391650000,
+      "Frequency": 23288
+    },
+    {
+      "No": 49,
+      "IDBrokerSummary": 969083,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "LG",
+      "FirmName": "Trimegah Sekuritas Indonesia Tbk.",
+      "Volume": 217248900,
+      "Value": 207034659800,
+      "Frequency": 14507
+    },
+    {
+      "No": 50,
+      "IDBrokerSummary": 969084,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "LS",
+      "FirmName": "Reliance Sekuritas Indonesia Tbk.",
+      "Volume": 67866900,
+      "Value": 14049488600,
+      "Frequency": 1587
+    },
+    {
+      "No": 51,
+      "IDBrokerSummary": 969085,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "MG",
+      "FirmName": "Semesta Indovest Sekuritas",
+      "Volume": 1664666400,
+      "Value": 351749776600,
+      "Frequency": 36430
+    },
+    {
+      "No": 52,
+      "IDBrokerSummary": 969086,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "MI",
+      "FirmName": "Victoria Sekuritas Indonesia",
+      "Volume": 11649000,
+      "Value": 4271827400,
+      "Frequency": 413
+    },
+    {
+      "No": 53,
+      "IDBrokerSummary": 969087,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "MU",
+      "FirmName": "Minna Padi Investama Sekuritas",
+      "Volume": 191983100,
+      "Value": 9402893500,
+      "Frequency": 2616
+    },
+    {
+      "No": 54,
+      "IDBrokerSummary": 969088,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "NI",
+      "FirmName": "BNI Sekuritas",
+      "Volume": 757398300,
+      "Value": 578114343200,
+      "Frequency": 42515
+    },
+    {
+      "No": 55,
+      "IDBrokerSummary": 969089,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "OD",
+      "FirmName": "BRI Danareksa Sekuritas",
+      "Volume": 693457500,
+      "Value": 304587450500,
+      "Frequency": 46786
+    },
+    {
+      "No": 56,
+      "IDBrokerSummary": 969090,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "OK",
+      "FirmName": "NET SEKURITAS",
+      "Volume": 2692000,
+      "Value": 2879249500,
+      "Frequency": 232
+    },
+    {
+      "No": 57,
+      "IDBrokerSummary": 969091,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "PC",
+      "FirmName": "FAC Sekuritas Indonesia",
+      "Volume": 73999400,
+      "Value": 23351777700,
+      "Frequency": 2806
+    },
+    {
+      "No": 58,
+      "IDBrokerSummary": 969092,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "PD",
+      "FirmName": "Indo Premier Sekuritas",
+      "Volume": 722480878,
+      "Value": 305640793160,
+      "Frequency": 69723
+    },
+    {
+      "No": 59,
+      "IDBrokerSummary": 969093,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "PF",
+      "FirmName": "Danasakti Sekuritas Indonesia",
+      "Volume": 9160000,
+      "Value": 2567839600,
+      "Frequency": 231
+    },
+    {
+      "No": 60,
+      "IDBrokerSummary": 969094,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "PG",
+      "FirmName": "Panca Global Sekuritas",
+      "Volume": 62445800,
+      "Value": 15474170300,
+      "Frequency": 2712
+    },
+    {
+      "No": 61,
+      "IDBrokerSummary": 969095,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "PI",
+      "FirmName": "Magenta Kapital Sekuritas Indonesia",
+      "Volume": 89445700,
+      "Value": 5351544000,
+      "Frequency": 1351
+    },
+    {
+      "No": 62,
+      "IDBrokerSummary": 969096,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "PO",
+      "FirmName": "Pilarmas Investindo Sekuritas",
+      "Volume": 63145700,
+      "Value": 45683727000,
+      "Frequency": 1846
+    },
+    {
+      "No": 63,
+      "IDBrokerSummary": 969097,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "PP",
+      "FirmName": "Aldiracita Sekuritas Indonesia",
+      "Volume": 5000,
+      "Value": 120000,
+      "Frequency": 1
+    },
+    {
+      "No": 64,
+      "IDBrokerSummary": 969098,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "QA",
+      "FirmName": "Tuntun Sekuritas Indonesia",
+      "Volume": 40395300,
+      "Value": 4621877500,
+      "Frequency": 3640
+    },
+    {
+      "No": 65,
+      "IDBrokerSummary": 969099,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "RB",
+      "FirmName": "Ina Sekuritas Indonesia",
+      "Volume": 81003000,
+      "Value": 152549292000,
+      "Frequency": 509
+    },
+    {
+      "No": 66,
+      "IDBrokerSummary": 969100,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "RF",
+      "FirmName": "Buana Capital Sekuritas",
+      "Volume": 2237800,
+      "Value": 1724273600,
+      "Frequency": 110
+    },
+    {
+      "No": 67,
+      "IDBrokerSummary": 969101,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "RG",
+      "FirmName": "Profindo Sekuritas Indonesia",
+      "Volume": 10392000,
+      "Value": 2024579000,
+      "Frequency": 383
+    },
+    {
+      "No": 68,
+      "IDBrokerSummary": 969102,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "RO",
+      "FirmName": "Pluang Maju Sekuritas",
+      "Volume": 49763400,
+      "Value": 20342934900,
+      "Frequency": 4885
+    },
+    {
+      "No": 69,
+      "IDBrokerSummary": 969103,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "RS",
+      "FirmName": "Yulie Sekuritas Indonesia Tbk.",
+      "Volume": 1834300,
+      "Value": 918836200,
+      "Frequency": 127
+    },
+    {
+      "No": 70,
+      "IDBrokerSummary": 969104,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "RX",
+      "FirmName": "Macquarie Sekuritas Indonesia",
+      "Volume": 583642216,
+      "Value": 1227821526140,
+      "Frequency": 23921
+    },
+    {
+      "No": 71,
+      "IDBrokerSummary": 969105,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "SA",
+      "FirmName": "Elit Sukses Sekuritas",
+      "Volume": 40409000,
+      "Value": 5859068000,
+      "Frequency": 2117
+    },
+    {
+      "No": 72,
+      "IDBrokerSummary": 969106,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "SF",
+      "FirmName": "Surya Fajar Sekuritas",
+      "Volume": 53149600,
+      "Value": 6855287000,
+      "Frequency": 1203
+    },
+    {
+      "No": 73,
+      "IDBrokerSummary": 969107,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "SH",
+      "FirmName": "Artha Sekuritas Indonesia",
+      "Volume": 129497500,
+      "Value": 32373450000,
+      "Frequency": 1689
+    },
+    {
+      "No": 74,
+      "IDBrokerSummary": 969108,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "SQ",
+      "FirmName": "BCA Sekuritas",
+      "Volume": 599567728,
+      "Value": 467517904900,
+      "Frequency": 40158
+    },
+    {
+      "No": 75,
+      "IDBrokerSummary": 969109,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "SS",
+      "FirmName": "Supra Sekuritas Indonesia",
+      "Volume": 350500,
+      "Value": 163815000,
+      "Frequency": 26
+    },
+    {
+      "No": 76,
+      "IDBrokerSummary": 969110,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "TF",
+      "FirmName": "Laba Sekuritas Indonesia",
+      "Volume": 7371800,
+      "Value": 2295591800,
+      "Frequency": 266
+    },
+    {
+      "No": 77,
+      "IDBrokerSummary": 969111,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "TP",
+      "FirmName": "OCBC Sekuritas Indonesia",
+      "Volume": 409721600,
+      "Value": 235835682000,
+      "Frequency": 27249
+    },
+    {
+      "No": 78,
+      "IDBrokerSummary": 969112,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "TS",
+      "FirmName": "Dwidana Sakti Sekuritas",
+      "Volume": 1520000,
+      "Value": 661706000,
+      "Frequency": 30
+    },
+    {
+      "No": 79,
+      "IDBrokerSummary": 969113,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "XA",
+      "FirmName": "NH Korindo Sekuritas Indonesia",
+      "Volume": 407699000,
+      "Value": 162257172900,
+      "Frequency": 19897
+    },
+    {
+      "No": 80,
+      "IDBrokerSummary": 969114,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "XC",
+      "FirmName": "Ajaib Sekuritas Asia",
+      "Volume": 1609987700,
+      "Value": 590057531300,
+      "Frequency": 154381
+    },
+    {
+      "No": 81,
+      "IDBrokerSummary": 969115,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "XL",
+      "FirmName": "Stockbit Sekuritas Digital",
+      "Volume": 5698672480,
+      "Value": 1455892798354,
+      "Frequency": 571066
+    },
+    {
+      "No": 82,
+      "IDBrokerSummary": 969116,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "YB",
+      "FirmName": "Yakin Bertumbuh Sekuritas",
+      "Volume": 437486700,
+      "Value": 101554743700,
+      "Frequency": 20850
+    },
+    {
+      "No": 83,
+      "IDBrokerSummary": 969117,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "YJ",
+      "FirmName": "Lotus Andalan Sekuritas",
+      "Volume": 136650662,
+      "Value": 47595065350,
+      "Frequency": 4346
+    },
+    {
+      "No": 84,
+      "IDBrokerSummary": 969118,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "YO",
+      "FirmName": "Amantara Sekuritas Indonesia",
+      "Volume": 530000,
+      "Value": 115065000,
+      "Frequency": 86
+    },
+    {
+      "No": 85,
+      "IDBrokerSummary": 969119,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "YP",
+      "FirmName": "Mirae Asset Sekuritas Indonesia",
+      "Volume": 1850477900,
+      "Value": 668067424600,
+      "Frequency": 127293
+    },
+    {
+      "No": 86,
+      "IDBrokerSummary": 969120,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "YU",
+      "FirmName": "CGS International Sekuritas Indonesia",
+      "Volume": 2239943668,
+      "Value": 1571006474044,
+      "Frequency": 63832
+    },
+    {
+      "No": 87,
+      "IDBrokerSummary": 969121,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "ZP",
+      "FirmName": "Maybank Sekuritas Indonesia",
+      "Volume": 2470319026,
+      "Value": 2066753522302,
+      "Frequency": 81368
+    },
+    {
+      "No": 88,
+      "IDBrokerSummary": 969122,
+      "Date": "2026-12-18T00:00:00",
+      "IDFirm": "ZR",
+      "FirmName": "Bumiputera Sekuritas",
+      "Volume": 22522100,
+      "Value": 11430288500,
+      "Frequency": 611
+    }
+  ]
 }
